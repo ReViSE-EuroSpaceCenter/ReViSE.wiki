@@ -35,4 +35,4 @@
 5. Phase de fin
 * Une animation textuelle et/ou audio de fin de partie est disponible
 
-=> Les animations de début et de fin de partie sont sélectionnables par le prof via un menu
+N.B. : Les animations de début et de fin de partie sont sélectionnables par le prof via un menu
