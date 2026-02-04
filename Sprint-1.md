@@ -10,6 +10,33 @@
 
 ## 9/2
 
+- ...
+
+
+## Snapshot burndown chart (mi-sprint) : 
+
 # Sprint Review
 
+## Fonctionnalités présentées :
+
+- ... [OK/NOK]
+
+## Feedback reçu :
+
+- ...
+
 # Sprint Retrospective
+
+## Ce qui s'est bien passé (keep) : 
+
+- ...
+
+## Ce qui a posé problème : 
+
+- ...
+
+## Actions d'amélioration pour le prochain sprint : 
+
+- ...
+
+## Burndown chart final :
