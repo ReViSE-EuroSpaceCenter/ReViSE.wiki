@@ -1,0 +1,11 @@
+- Le code respecte les conventions de style de ce projet
+- Une auto-révision du code a été effectuée
+- Le code a été vérifié et toutes les fautes d’orthographe ont été corrigées
+- Le code est commenté, en particulier dans les parties difficiles à comprendre
+- Les modifications correspondantes ont été apportées à la documentation
+- Les modifications ne génèrent aucun nouvel avertissement
+- Des tests ont été ajoutés pour prouver que le correctif est efficace ou que la fonctionnalité fonctionne
+- Les tests unitaires nouveaux et existants passent en local avec ces modifications
+- Toutes les modifications dépendantes ont été fusionnées et publiées dans les modules en aval
+- Le code est poussé sur la branche 'main'
+- Le code a été review par au moins 1 pair
