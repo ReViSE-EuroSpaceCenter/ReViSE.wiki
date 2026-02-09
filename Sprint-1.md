@@ -10,7 +10,8 @@
 
 ## 9/2
 
-- ...
+- [Hugo] Mise en place d'un serveur de test, avec déploiement automatique
+- [Hugo] Structure backend + websocket configuration
 
 
 ## Snapshot burndown chart (mi-sprint) : 
