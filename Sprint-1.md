@@ -17,7 +17,8 @@
 ## 10/2
 
 - [Erin] Tailwind configuration + Api REST (côté front)
-- [Taj] Debut de la page de Page lobby 
+- [Taj] Debut de la page de Page lobby
+- [Simon] Fix problème dans le workflow Java CI with Maven et correction des required workflows 
 
 
 ## Snapshot burndown chart (mi-sprint) : 
