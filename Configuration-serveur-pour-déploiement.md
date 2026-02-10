@@ -98,9 +98,80 @@ sudo chown revise:revise /opt/app
 cd /opt/app
 ```
 
+## DNS config
+
+Ajouter les entrées: 
+
+- domaine.com.         A     (IP)
+- www.domaine.com.     A     (IP)
+
 ## NGINX config
 
+Fichier: nginx/nginx.conf
+
+```
+events {}
+
+http {
+
+  server {
+    listen 80;
+    server_name domaine.com www.domaine.com;
+
+    location /.well-known/acme-challenge/ {
+      root /var/www/certbot;
+    }
+
+    location / {
+      return 301 https://$host$request_uri;
+    }
+  }
+
+  server {
+    listen 443 ssl http2;
+    server_name ton-domaine.com www.domaine.com;
+
+    ssl_certificate /etc/letsencrypt/live/domaine.com/fullchain.pem;
+    ssl_certificate_key /etc/letsencrypt/live/domaine.com/privkey.pem;
+
+    ssl_protocols TLSv1.2 TLSv1.3;
+    ssl_prefer_server_ciphers off;
+
+    add_header X-Frame-Options DENY always;
+    add_header X-Content-Type-Options nosniff always;
+    add_header X-XSS-Protection "1; mode=block" always;
+    add_header Referrer-Policy strict-origin always;
+
+    location / {
+      proxy_pass http://frontend:80;
+      proxy_set_header Host $host;
+      proxy_set_header X-Real-IP $remote_addr;
+      proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+      proxy_set_header X-Forwarded-Proto $scheme;
+    }
+
+    location /api/ {
+      proxy_pass http://backend:8080/;
+      proxy_set_header Host $host;
+      proxy_set_header X-Real-IP $remote_addr;
+      proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+      proxy_set_header X-Forwarded-Proto $scheme;
+    }
+  }
+}
+```
+
 ## HTTPS (Let's Encrypt)
+
+Installer Certbot: 
+```bash
+sudo apt install certbot -y
+```
+
+Générer certificat:
+```bash 
+sudo certbot certonly --standalone -d domaine.com
+```
 
 
 
