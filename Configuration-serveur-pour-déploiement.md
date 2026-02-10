@@ -75,13 +75,32 @@ newgrp docker
 ```
 
 ## Architecture du projet
+```bash
+/opt/app
+│
+├── docker-compose.yml
+├── nginx/
+│   ├── nginx.conf
+│   └── certbot/
+│
+├── ReViSE-Backend/
+│   └── Dockerfile
+│
+└── ReViSE-Frontend/
+    └── Dockerfile
+```
+
+Création dossier: 
 
 ```bash
 sudo mkdir -p /opt/app
-sudo chown deploy:deploy /opt/app
+sudo chown revise:revise /opt/app
 cd /opt/app
 ```
 
+## NGINX config
+
+## HTTPS (Let's Encrypt)
 
 
 
