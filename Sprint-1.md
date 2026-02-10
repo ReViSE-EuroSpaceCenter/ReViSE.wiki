@@ -17,6 +17,7 @@
 ## 10/2
 
 - [Erin] Tailwind configuration + Api REST (côté front)
+- [Taj] Debut de la page de Page lobby 
 
 
 ## Snapshot burndown chart (mi-sprint) : 
