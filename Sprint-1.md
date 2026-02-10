@@ -12,6 +12,11 @@
 
 - [Hugo] Mise en place d'un serveur de test, avec déploiement automatique
 - [Hugo] Structure backend + websocket configuration
+- [Erin] Structure frontend (organisation des pages)
+
+## 10/2
+
+- [Erin] Tailwind configuration + Api REST (côté front)
 
 
 ## Snapshot burndown chart (mi-sprint) : 
