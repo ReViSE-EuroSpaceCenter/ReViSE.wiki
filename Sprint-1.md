@@ -21,6 +21,15 @@
 - [Simon] Fix problème dans le workflow Java CI with Maven et correction des required workflows 
 - [Mallory] Correction PR Improve + Début du lancement de la partie (backend)
 
+## 11/2
+
+- [Simon] Début du lancement de la partie (front) + checklist de fin de tour
+
+## 12/2
+
+- [Simon] amélioration du lancement de la partie (front) + checklist de fin de tour
+
+
 ## Snapshot burndown chart (mi-sprint) : 
 
 # Sprint Review
