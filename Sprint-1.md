@@ -28,6 +28,10 @@
 ## 12/2
 
 - [Simon] amélioration du lancement de la partie (front) + checklist de fin de tour
+- [Hugo] Diagram de séquence pour rejoindre un lobby
+
+## 13/2
+- [Hugo] Modification de la logique pour rejoindre une lobby
 
 
 ## Snapshot burndown chart (mi-sprint) : 
