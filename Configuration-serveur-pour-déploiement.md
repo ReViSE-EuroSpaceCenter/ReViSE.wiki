@@ -80,8 +80,7 @@ newgrp docker
 │
 ├── docker-compose.yml
 ├── nginx/
-│   ├── nginx.conf
-│   └── certbot/
+│   └── nginx.conf
 │
 ├── ReViSE-Backend/
 │   └── Dockerfile
@@ -116,7 +115,7 @@ http {
 
   server {
     listen 80;
-    server_name domaine.com www.domaine.com;
+    server_name {domaine.com} www.{domaine.com};
 
     location /.well-known/acme-challenge/ {
       root /var/www/certbot;
@@ -129,10 +128,10 @@ http {
 
   server {
     listen 443 ssl http2;
-    server_name ton-domaine.com www.domaine.com;
+    server_name {domaine.com} www.{domaine.com};
 
-    ssl_certificate /etc/letsencrypt/live/domaine.com/fullchain.pem;
-    ssl_certificate_key /etc/letsencrypt/live/domaine.com/privkey.pem;
+    ssl_certificate /etc/letsencrypt/live/{domaine.com}/fullchain.pem;
+    ssl_certificate_key /etc/letsencrypt/live/{domaine.com}/privkey.pem;
 
     ssl_protocols TLSv1.2 TLSv1.3;
     ssl_prefer_server_ciphers off;
@@ -143,7 +142,7 @@ http {
     add_header Referrer-Policy strict-origin always;
 
     location / {
-      proxy_pass http://frontend:80;
+      proxy_pass http://frontend:3000;
       proxy_set_header Host $host;
       proxy_set_header X-Real-IP $remote_addr;
       proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
@@ -170,7 +169,7 @@ sudo apt install certbot -y
 
 Générer certificat:
 ```bash 
-sudo certbot certonly --standalone -d domaine.com
+sudo certbot certonly --standalone -d {domaine.com}
 ```
 
 
