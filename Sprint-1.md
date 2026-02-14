@@ -33,6 +33,8 @@
 ## 13/2
 - [Hugo] Modification de la logique pour rejoindre une lobby
 
+## 14/2
+- [Simon] création de la page mission (dite encodage dans les us) + amélioration modal checklist
 
 ## Snapshot burndown chart (mi-sprint) : 
 
