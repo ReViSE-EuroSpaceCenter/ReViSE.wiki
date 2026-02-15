@@ -35,6 +35,7 @@
 
 ## 14/2
 - [Simon] création de la page mission (dite encodage dans les us) + amélioration modal checklist
+- [Hugo] Correction de bug + déploiement sur le serveur
 
 ## Snapshot burndown chart (mi-sprint) : 
 
