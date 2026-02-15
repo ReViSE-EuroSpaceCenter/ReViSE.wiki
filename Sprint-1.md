@@ -37,6 +37,9 @@
 - [Simon] création de la page mission (dite encodage dans les us) + amélioration modal checklist
 - [Hugo] Correction de bug + déploiement sur le serveur
 
+## 14/2
+- [Simon] amélioration de la page mission (dite encodage dans les us) + demander au back de lancer une partie (frontend)
+
 ## Snapshot burndown chart (mi-sprint) : 
 
 # Sprint Review
