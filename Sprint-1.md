@@ -30,9 +30,11 @@
 - [Simon] amélioration du lancement de la partie (front) + checklist de fin de tour
 - [Hugo] Diagram de séquence pour rejoindre un lobby
 - [Erin] Mise en place des websockets (front)
+- [Mallory] Fin du lancement de la partie + stockage de la partie (backend) + Changement de droit de merge (Résolution Bug)
 
 ## 13/2
 - [Hugo] Modification de la logique pour rejoindre une lobby
+- [Mallory] Correction permission de sécurité sur les workflows du repository (backend)
 
 ## 14/2
 - [Simon] création de la page mission (dite encodage dans les us) + amélioration modal checklist
