@@ -29,6 +29,7 @@
 
 - [Simon] amélioration du lancement de la partie (front) + checklist de fin de tour
 - [Hugo] Diagram de séquence pour rejoindre un lobby
+- [Erin] Mise en place des websockets (front)
 
 ## 13/2
 - [Hugo] Modification de la logique pour rejoindre une lobby
@@ -36,9 +37,11 @@
 ## 14/2
 - [Simon] création de la page mission (dite encodage dans les us) + amélioration modal checklist
 - [Hugo] Correction de bug + déploiement sur le serveur
+- [Erin] Modification du workflow des websockets selon le diagramme de séquence (front)
 
 ## 15/2
 - [Simon] amélioration de la page mission (dite encodage dans les us) + demander au back de lancer une partie (frontend)
+- [Erin] Réalisation de la page d'accueil (TSX / Tailwind)
 
 ## Snapshot burndown chart (mi-sprint) : 
 
