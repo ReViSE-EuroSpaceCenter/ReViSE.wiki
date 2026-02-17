@@ -42,8 +42,11 @@
 - [Erin] Modification du workflow des websockets selon le diagramme de séquence (front)
 
 ## 15/2
-- [Simon] amélioration de la page mission (dite encodage dans les us) + demander au back de lancer une partie (frontend)
+- [Simon] Amélioration de la page mission (dite encodage dans les us) + demander au back de lancer une partie (frontend)
 - [Erin] Réalisation de la page d'accueil (TSX / Tailwind)
+
+## 17/2
+- [Hugo] Review + déploiement
 
 ## BurnUp chart : 
 
