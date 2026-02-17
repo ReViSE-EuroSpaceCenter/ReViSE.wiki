@@ -45,7 +45,7 @@
 - [Simon] amélioration de la page mission (dite encodage dans les us) + demander au back de lancer une partie (frontend)
 - [Erin] Réalisation de la page d'accueil (TSX / Tailwind)
 
-## Burnup chart : 
+## BurnUp chart : 
 
 # Sprint Review
 
