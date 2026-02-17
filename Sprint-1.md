@@ -51,11 +51,13 @@
 ## 16/2
 - [Mallory] Début de la validation des missions (backend)
 - [Taj] Amelioration du style des deux pages ('rejoindre partie' et 'code affiché') + correction des erreurs 
+- [Erin] Réalisation de la page pour choisir son équipe
 
 ## 17/2
 - [Hugo] Review + déploiement
 - [Mallory] Fin de la validations des missions (backend) + Changement de droit de merge (Résolution Bug)
 - [Taj] Modification du style des boutons
+- [Erin] Amélioration de la cohérence du style entre les pages
 
 ## BurnUp chart : 
 
