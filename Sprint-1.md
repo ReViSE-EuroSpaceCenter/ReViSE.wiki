@@ -45,7 +45,7 @@
 - [Simon] amélioration de la page mission (dite encodage dans les us) + demander au back de lancer une partie (frontend)
 - [Erin] Réalisation de la page d'accueil (TSX / Tailwind)
 
-## Snapshot burndown chart (mi-sprint) : 
+## Burnup chart : 
 
 # Sprint Review
 
@@ -70,5 +70,3 @@
 ## Actions d'amélioration pour le prochain sprint : 
 
 - ...
-
-## Burndown chart final :
