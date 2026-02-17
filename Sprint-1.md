@@ -34,23 +34,28 @@
 
 ## 13/2
 - [Hugo] Modification de la logique pour rejoindre une lobby
+- [Taj] Page d'affichage du code
 - [Mallory] Correction permission de sécurité sur les workflows du repository (backend)
 
 ## 14/2
 - [Simon] création de la page mission (dite encodage dans les us) + amélioration modal checklist
 - [Hugo] Correction de bug + déploiement sur le serveur
+- [Taj] Finalisation de la page d'affichage du code et debut de la page 'rejoindre partie'
 - [Erin] Modification du workflow des websockets selon le diagramme de séquence (front)
 
 ## 15/2
 - [Simon] Amélioration de la page mission (dite encodage dans les us) + demander au back de lancer une partie (frontend)
 - [Erin] Réalisation de la page d'accueil (TSX / Tailwind)
+- [Taj] Finalisation de la page 'rejoindre partie' + correction des erreurs des deux pages
 
 ## 16/2
 - [Mallory] Début de la validation des missions (backend)
+- [Taj] Amelioration du style des deux pages ('rejoindre partie' et 'code affiché') + correction des erreurs 
 
 ## 17/2
 - [Hugo] Review + déploiement
 - [Mallory] Fin de la validations des missions (backend) + Changement de droit de merge (Résolution Bug)
+- [Taj] Modification du style des boutons
 
 ## BurnUp chart : 
 
