@@ -45,8 +45,12 @@
 - [Simon] Amélioration de la page mission (dite encodage dans les us) + demander au back de lancer une partie (frontend)
 - [Erin] Réalisation de la page d'accueil (TSX / Tailwind)
 
+## 16/2
+- [Mallory] Début de la validation des missions (backend)
+
 ## 17/2
 - [Hugo] Review + déploiement
+- [Mallory] Fin de la validations des missions (backend) + Changement de droit de merge (Résolution Bug)
 
 ## BurnUp chart : 
 
