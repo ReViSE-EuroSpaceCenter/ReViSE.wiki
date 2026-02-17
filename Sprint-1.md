@@ -50,8 +50,8 @@
 
 ## 16/2
 - [Mallory] Début de la validation des missions (backend)
-- [Taj] Amelioration du style des deux pages ('rejoindre partie' et 'code affiché') + correction des erreurs 
-- [Erin] Réalisation de la page pour choisir son équipe
+- [Taj] Amelioration du style des deux pages ('rejoindre partie' et 'code affiché') + correction des erreurs
+- [Erin] Réalisation de la page pour choisir son équipe
 
 ## 17/2
 - [Hugo] Review + déploiement
