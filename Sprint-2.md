@@ -1,14 +1,14 @@
-*Date* : 16/2 → 1/3
+*Date* : 19/2 → 4/3
 
 # Sprint Planning
 
-*Sprint Goal* : Mettre en place la structure globale du projet (frontend + backend)
+*Sprint Goal* : Mise en place des écrans de partie (prof et élève), permettant de remplir les missions effectuées
 
 *Capacité de l'équipe* : totale
 
 # Daily
 
-## 16/2
+## 19/2
 
 - ...
 
