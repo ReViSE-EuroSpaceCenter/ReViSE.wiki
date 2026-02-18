@@ -60,6 +60,7 @@
 - [Erin] Amélioration de la cohérence du style entre les pages
 
 ## BurnUp chart : 
+<img width="992" height="452" alt="image" src="https://github.com/user-attachments/assets/fb9b4be1-3369-47f7-b05c-1ed4c8442532" />
 
 # Sprint Review
 
