@@ -58,6 +58,7 @@
 - [Mallory] Fin de la validations des missions (backend) + Changement de droit de merge (Résolution Bug)
 - [Taj] Modification du style des boutons
 - [Erin] Amélioration de la cohérence du style entre les pages
+- [Simon] Fin de la validations des missions (frontend) et fin demander au back de lancer une partie (frontend)
 
 ## BurnUp chart : 
 <img width="992" height="452" alt="image" src="https://github.com/user-attachments/assets/fb9b4be1-3369-47f7-b05c-1ed4c8442532" />
