@@ -63,6 +63,10 @@
 ## BurnUp chart : 
 <img width="992" height="452" alt="image" src="https://github.com/user-attachments/assets/fb9b4be1-3369-47f7-b05c-1ed4c8442532" />
 
+Remarques : 
+- La bosse au milieu du sprint au niveau des tâches du sprint vient d'une dépendance implicite des tâches. Lors de la tâche "rejoindre une partie" (présente dans le sprint), il faut implicitement choisir le nombre d'équipe (4/6). Cette tâche aurait du faire parti du sprint et a été ajouté par la suite.
+
+
 # Sprint Review
 
 ## Fonctionnalités présentées :
@@ -103,8 +107,8 @@
 - Faciliter le testing du frontend grâce au backend
 
 ## Ressenti sur le Sprint
-- Hugo 8/10
-- Mallory 7/10
-- Erin 8/10
-- Simon 7/10
-- Taj 7/10
+- Hugo : 8/10
+- Mallory : 7/10
+- Erin : 8/10
+- Simon : 7/10
+- Taj : 7/10
