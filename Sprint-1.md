@@ -67,22 +67,44 @@
 
 ## Fonctionnalités présentées :
 
-- ... [OK/NOK]
+- Page d'accueil [RAS]
+- Création d'un lobby [RAS]
+- Rejoindre un lobby [RAS]
+- Lancer une partie [RAS]
 
 ## Feedback reçu :
 
-- ...
+- Maquettes client reçue
+- Donner l'accès plus rapidement avant le sprint review
+- Ne pas hésiter à confronter les visions sur le design
+- Ne pas hésiter à poser des questions aux clients
 
 # Sprint Retrospective
 
 ## Ce qui s'est bien passé (keep) : 
 
-- ...
+- Bonne cohésion d'équipe
+- Entraide entre les membres
+- Sprint objectif rempli
 
 ## Ce qui a posé problème : 
 
-- ...
+- Trop de dépendances entre les différentes tâches, tâche qui se superpose
+- Tâche implicite mal identifié
+- Description de tâche pas toujours claire et assez détaillée
+- Difficulté de compréhension entre le backend et frontend
+- Difficulté de tester les tâches du frontend (besoin d'initier tous les clients)
 
 ## Actions d'amélioration pour le prochain sprint : 
 
-- ...
+- Passer plus de temps sur le Sprint Planning
+- Mieux repartir les tâches pour réduire les dépendances entre les tâches des membres de l'équipe
+- Communiquer et mieux d'écrire les échanges entre le backend et le frontend
+- Faciliter le testing du frontend grâce au backend
+
+## Ressenti sur le Sprint
+- Hugo 8/10
+- Mallory 7/10
+- Erin 8/10
+- Simon 7/10
+- Taj 7/10
