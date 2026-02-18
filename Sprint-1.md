@@ -1,4 +1,4 @@
-*Date* : 9/2 → 15/2
+*Date* : 9/2 → 18/2
 
 # Sprint Planning
 
