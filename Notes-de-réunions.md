@@ -1,4 +1,21 @@
-# 3/2/2026
+# 18/02/2026
+Objectif du Sprint n°2 : Gestion des missions (côté professeur et côté élèves)
+
+### Modifications à apporter sur le Sprint n°1
+Le style des différents écrans sera revu lors de prochains sprints, lorsque nous aurons accès aux éléments visuels des maquettes. 
+Sur la page d'affichage du code de la partie, les badges des équipes devront apparaitre grisés par défaut, puis s'afficher en couleur une fois l'équipe connectée à la partie.
+
+### Eléments de réponse pour le Sprint n°2
+* Les maquettes et les textes ont été transmis par mail et ajoutés au wiki
+* L'écran "Mission" comprend une boite à outils avec les boutons suivants : Etat des missions, Fin de tour, Aide IA et Tutoriels (réservé aux professeurs)
+* Chaque équipe dispose de 7 missions et de 2 missions bonus, à l'exception de l'équipe MECA qui dispose de 8 missions
+* La saisie des ressources n'est requise qu'à la fin de la phase mission
+* Sur le dashboard professeur, une barre de progression des missions est affichée. Pour les équipes ayant terminées leurs missions, cette barre est remplacée par l'affichage du nombre d'énergies restantes
+
+### Remarques
+Afin d'obtenir davantage de retours, un message sera envoyé sur Teams pour informer qu'une nouvelle fonctionnalité a été déployé sur le serveur de test : https://test-revise.org 
+
+# 3/02/2026
 
 ### Organisation et communication
 * Les dates des Sprint Review et Sprint Planning ont été définies (cf. réunions planifiées dans Teams).
