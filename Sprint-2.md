@@ -14,7 +14,7 @@
 
 ## 20/2
 - [Hugo] Gestion des parties fantome + amélioration des tests unitaires
--[Simon] Affichage des missions (arborescence)
+- [Simon] Affichage des missions (arborescence)
 
 
 ## Burnup chart final : 
