@@ -16,7 +16,9 @@
 - [Hugo] Gestion des parties fantome + amélioration des tests unitaires
 
 
-## Snapshot burndown chart (mi-sprint) : 
+## Burnup chart final : 
+
+Remarques :
 
 # Sprint Review
 
@@ -41,5 +43,3 @@
 ## Actions d'amélioration pour le prochain sprint : 
 
 - ...
-
-## Burndown chart final :
