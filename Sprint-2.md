@@ -10,7 +10,10 @@
 
 ## 19/2
 
-- ...
+- [All] Sprint planning
+
+## 20/2
+- [Hugo] Gestion des parties fantome + amélioration des tests unitaires
 
 
 ## Snapshot burndown chart (mi-sprint) : 
