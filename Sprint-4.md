@@ -1,4 +1,4 @@
-*Date* : 16/3 → 29/3
+*Date* : 19/3 → 1/4
 
 # Sprint Planning
 
@@ -8,12 +8,13 @@
 
 # Daily
 
-## 16/3
+## 19/3
 
 - ...
 
+## Burnup chart final : 
 
-## Snapshot burndown chart (mi-sprint) : 
+Remarques :
 
 # Sprint Review
 
@@ -38,5 +39,3 @@
 ## Actions d'amélioration pour le prochain sprint : 
 
 - ...
-
-## Burndown chart final :
