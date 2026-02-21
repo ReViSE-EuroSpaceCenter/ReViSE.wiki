@@ -17,6 +17,9 @@
 
 - [Simon] Affichage des missions (arborescence)
 
+## 21/2
+- [Hugo] Lobby par défaut pour le testing + exposer endpoint pour info lobby
+
 
 ## Burnup chart final : 
 
