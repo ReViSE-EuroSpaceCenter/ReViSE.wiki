@@ -6,6 +6,12 @@ Pour Ubuntu
 apt update && apt upgrade -y
 ```
 
+## Datetime
+
+```bash
+sudo timedatectl set-timezone Europe/Paris
+```
+
 ## Sécurité SSH
 
 ```bash
