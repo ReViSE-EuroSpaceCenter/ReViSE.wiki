@@ -20,6 +20,8 @@
 ## 21/2
 - [Hugo] Lobby par défaut pour le testing + exposer endpoint pour info lobby
 
+- [Simon] Suites affichage des missions (arborescence) + affichage de la checklist
+
 
 ## Burnup chart final : 
 
