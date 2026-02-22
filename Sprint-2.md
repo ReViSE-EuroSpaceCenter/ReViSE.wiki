@@ -22,6 +22,8 @@
 
 - [Simon] Suites affichage des missions (arborescence) + affichage de la checklist
 
+## 22/2
+- [Simon] Suites et fin affichage des missions (arborescence)
 
 ## Burnup chart final : 
 
