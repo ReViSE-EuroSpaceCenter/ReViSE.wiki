@@ -31,6 +31,7 @@
 ## 23/2
 - [Hugo] Code Review
 - [Erin] Boîte à outils (fin) + Affichage des descriptions des technologies IA
+- [Simon] peaufinage du design de l'affichage des missions (arborescence)
 
 ## Burnup chart final : 
 
