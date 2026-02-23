@@ -21,12 +21,15 @@
 - [Hugo] Lobby par défaut pour le testing + exposer endpoint pour info lobby
 
 - [Simon] Suite affichage des missions (arborescence) + affichage de la checklist
+- [Erin] Réalisation de la boîte à outils pour les profs et élèves
 
 ## 22/2
 - [Simon] Suite et fin affichage des missions (arborescence)
+- [Erin] Boîte à outils (fin)
 
 ## 23/2
 - [Hugo] Code Review
+- [Erin] Affichage des descriptions des technologies IA
 
 ## Burnup chart final : 
 
