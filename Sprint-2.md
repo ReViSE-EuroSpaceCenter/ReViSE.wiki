@@ -25,6 +25,9 @@
 ## 22/2
 - [Simon] Suite et fin affichage des missions (arborescence)
 
+## 23/2
+- [Hugo] Code Review
+
 ## Burnup chart final : 
 
 Remarques :
