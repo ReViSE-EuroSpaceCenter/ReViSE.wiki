@@ -34,6 +34,9 @@
 - [Erin] Boîte à outils (fin) + Affichage des descriptions des technologies IA
 - [Simon] peaufinage du design de l'affichage des missions (arborescence)
 
+
+## 24/2
+- [Taj] Suite de l'affichage des progressions logo-équipe et badges 
 ## Burnup chart final : 
 
 Remarques :
