@@ -27,6 +27,7 @@
 ## 22/2
 - [Simon] Suite et fin affichage des missions (arborescence)
 - [Erin] Code review
+- [Taj] debut de l'Us 53 affichage des progression + logo coté prof
 
 ## 23/2
 - [Hugo] Code Review
