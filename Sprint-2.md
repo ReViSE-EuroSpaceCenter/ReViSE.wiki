@@ -37,7 +37,14 @@
 
 ## 24/2
 - [Taj] Suite de l'affichage des progressions logo-équipe et badges 
-## Burnup chart final : 
+## Burnup chart final :
+
+## 25/2
+-[Simon] Test frontend 
+
+## 26/2
+-[Simon] Action sur les boutons mission (valider/invalider)
+
 
 Remarques :
 
