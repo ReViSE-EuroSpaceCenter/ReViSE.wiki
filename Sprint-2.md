@@ -42,9 +42,11 @@
 ## 25/2
 - [Simon] Test frontend 
 - [Mallory] Création d'une version de la boîte à outil épurée
+- [Erin] Gestion des erreurs renvoyées par le back : mise en place du dictionnaire côté front
 
 ## 26/2
 - [Simon] Action sur les boutons mission (valider/invalider)
+- [Erin] Gestion des erreurs renvoyées par le back : affichage des erreurs à l'utilisateur
 
 ## 27/2
 - [Hugo] Etat mission + review
