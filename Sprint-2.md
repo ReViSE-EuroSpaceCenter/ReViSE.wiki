@@ -51,6 +51,7 @@
 ## 27/2
 - [Hugo] Etat mission + review
 - [Mallory] Adaptation de la nouvelle boîte à outil pour le texte multiligne
+- [Erin] Code review
 
 ## Burnup chart final :
 
