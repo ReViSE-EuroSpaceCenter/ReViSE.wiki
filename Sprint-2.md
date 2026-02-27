@@ -43,6 +43,9 @@
 ## 26/2
 - [Simon] Action sur les boutons mission (valider/invalider)
 
+## 27/2
+- [Hugo] Etat mission + review
+
 ## Burnup chart final :
 
 Remarques :
