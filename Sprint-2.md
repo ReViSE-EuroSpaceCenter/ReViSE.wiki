@@ -14,37 +14,41 @@
 
 ## 20/2
 - [Hugo] Gestion des parties fantome + amélioration des tests unitaires
-
 - [Simon] Affichage des missions (arborescence)
-
 - [Erin] Réalisation de la boîte à outils pour les profs et élèves
+- [Mallory] Refactor de la gestion des missions + review
 
 ## 21/2
 - [Hugo] Lobby par défaut pour le testing + exposer endpoint pour info lobby
-
 - [Simon] Suite affichage des missions (arborescence) + affichage de la checklist
+- [Mallory] Ajout de tests unitaires + review
 
 ## 22/2
 - [Simon] Suite et fin affichage des missions (arborescence)
 - [Erin] Code review
 - [Taj] debut de l'Us 53 affichage des progression + logo coté prof
+- [Mallory] Gestion des erreurs (backend) + review
 
 ## 23/2
 - [Hugo] Code Review
 - [Erin] Boîte à outils (fin) + Affichage des descriptions des technologies IA
 - [Simon] peaufinage du design de l'affichage des missions (arborescence)
+- [Mallory] Tests unitaires pour la gestion des erreurs
 
 ## 24/2
 - [Taj] Suite de l'affichage des progressions logo-équipe et badges 
+- [Mallory] Changement du workflow de Sonar pour Dependabot
 
 ## 25/2
 - [Simon] Test frontend 
+- [Mallory] Création d'une version de la boîte à outil épurée
 
 ## 26/2
 - [Simon] Action sur les boutons mission (valider/invalider)
 
 ## 27/2
 - [Hugo] Etat mission + review
+- [Mallory] Adaptation de la nouvelle boîte à outil pour le texte multiligne
 
 ## Burnup chart final :
 
