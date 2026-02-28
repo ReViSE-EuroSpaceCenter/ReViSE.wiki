@@ -52,6 +52,10 @@
 - [Hugo] Etat mission + review
 - [Mallory] Adaptation de la nouvelle boîte à outil pour le texte multiligne
 - [Erin] Code review
+- [Simon] Validation et invalidation des missions
+
+## 28/2
+- [Simon] Validation et invalidation des missions (suite)
 
 ## Burnup chart final :
 
