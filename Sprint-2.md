@@ -57,6 +57,9 @@
 ## 28/2
 - [Simon] Validation et invalidation des missions (suite)
 
+## 01/3
+- [Simon] Validation et invalidation des missions (amélioration) et refresh page mission
+
 ## Burnup chart final :
 
 Remarques :
