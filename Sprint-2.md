@@ -59,6 +59,7 @@
 
 ## 01/3
 - [Simon] Validation et invalidation des missions (amélioration) et refresh page mission
+- [Erin] Correction des issues SonarQube + Amélioration de la checklist selon les retours client
 
 ## Burnup chart final :
 
