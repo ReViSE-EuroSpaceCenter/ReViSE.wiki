@@ -63,6 +63,7 @@
 
 ## 02/3
 - [Mallory] Nettoyage du repo front (dependabot, branch, ...) + Review + Correction CORS
+- [Hugo] Review de code + test + correction PR
 
 ## Burnup chart final :
 
