@@ -61,6 +61,9 @@
 - [Simon] Validation et invalidation des missions (amélioration) et refresh page mission
 - [Erin] Correction des issues SonarQube + Amélioration de la checklist selon les retours client
 
+## 02/3
+- [Mallory] Nettoyage du repo front (dependabot, branch, ...) + Review + Correction CORS
+
 ## Burnup chart final :
 
 Remarques :
