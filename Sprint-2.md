@@ -65,6 +65,7 @@
 - [Mallory] Nettoyage du repo front (dependabot, branch, ...) + Review + Correction CORS
 - [Hugo] Review de code + test + correction PR
 - [Erin] Code review
+- [Simon] Validation et invalidation des missions (correction review) et refresh page mission (fin et correction review)
 
 ## Burnup chart final :
 
