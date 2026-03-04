@@ -67,7 +67,11 @@
 - [Erin] Code review
 - [Simon] Validation et invalidation des missions (correction review) et refresh page mission (fin et correction review)
 
+## 04/3
+- [Hugo] Review + déploiement
+
 ## Burnup chart final :
+
 
 Remarques :
 
