@@ -75,6 +75,9 @@
 
 Remarques :
 
+- Les pointes de développement correspondent au weekend, moment où l'équipe de développement à plus de temps.
+- Les phases de stagnation correspondent aux jours de cours, moment où moins de temps est disponible pour développer.
+
 # Sprint Review
 
 ## Fonctionnalités présentées :
