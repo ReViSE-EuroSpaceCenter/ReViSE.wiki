@@ -10,7 +10,7 @@
 
 ## 5/3
 
-- ...
+- [All] Sprint planning
 
 
 ## Burnup chart final : 
