@@ -34,6 +34,7 @@
 - [Erin] Boîte à outils (fin) + Affichage des descriptions des technologies IA
 - [Simon] peaufinage du design de l'affichage des missions (arborescence)
 - [Mallory] Tests unitaires pour la gestion des erreurs
+- [Taj] suite de l'us 53 
 
 ## 24/2
 - [Taj] Suite de l'affichage des progressions logo-équipe et badges 
@@ -53,6 +54,7 @@
 - [Mallory] Adaptation de la nouvelle boîte à outil pour le texte multiligne
 - [Erin] Code review
 - [Simon] Validation et invalidation des missions
+- [Taj] Suite de l'affichage des progressions logo-équipe et badges 
 
 ## 28/2
 - [Simon] Validation et invalidation des missions (suite)
@@ -60,15 +62,18 @@
 ## 01/3
 - [Simon] Validation et invalidation des missions (amélioration) et refresh page mission
 - [Erin] Correction des issues SonarQube + Amélioration de la checklist selon les retours client
+- [Taj] Suite de l'us 53 correction des erreurs
 
 ## 02/3
 - [Mallory] Nettoyage du repo front (dependabot, branch, ...) + Review + Correction CORS
 - [Hugo] Review de code + test + correction PR
 - [Erin] Code review
+- [Taj] review 
 - [Simon] Validation et invalidation des missions (correction review) et refresh page mission (fin et correction review)
 
 ## 04/3
 - [Hugo] Review + déploiement
+- [Taj] Review + correction des erreurs + deploiement 
 
 ## Burnup chart final :
 <img width="985" height="432" alt="Screenshot 2026-03-04 at 21 02 06" src="https://github.com/user-attachments/assets/1b3dba82-fedb-4a91-b7eb-2faffe00627a" />
