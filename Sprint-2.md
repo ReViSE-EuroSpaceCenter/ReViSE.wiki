@@ -74,6 +74,7 @@
 ## 04/3
 - [Hugo] Review + déploiement
 - [Taj] Review + correction des erreurs + deploiement 
+- [Erin] Code review
 
 ## Burnup chart final :
 <img width="985" height="432" alt="Screenshot 2026-03-04 at 21 02 06" src="https://github.com/user-attachments/assets/1b3dba82-fedb-4a91-b7eb-2faffe00627a" />
