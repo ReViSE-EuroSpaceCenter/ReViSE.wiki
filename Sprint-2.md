@@ -118,7 +118,7 @@ Remarques :
 
 ## Actions d'amélioration pour le prochain sprint : 
 
-- Politique de branching plus claire : une fois qu'une PR est approuvé, le créateur doit la merge
+- Politique de branching plus claire : une fois qu'une PR est approuvée, le créateur doit la merge
 - Politique de branching plus claire : une fois qu'une PR est merge, le créateur doit supprimer la branche
 - Poser des questions aux clients et lui demander de bien définir la tâche
 
