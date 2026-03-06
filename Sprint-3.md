@@ -2,7 +2,7 @@
 
 # Sprint Planning
 
-*Sprint Goal* : Mettre en place la structure globale du projet (frontend + backend)
+*Sprint Goal* : Finalisation de la partie mission et amélioration global du site
 
 *Capacité de l'équipe* : totale
 
