@@ -7,5 +7,6 @@
 - Des tests ont été ajoutés pour prouver que le correctif est efficace ou que la fonctionnalité fonctionne
 - Les tests unitaires nouveaux et existants passent en local avec ces modifications
 - Toutes les modifications dépendantes ont été fusionnées et publiées dans les modules en aval
-- Le code est poussé sur la branche 'main'
 - Le code a été review par au moins 1 pair
+- La PR a été merge **par le créateur**, une fois approuvée par la review
+- La branche de la PR merge a été supprimée **par le créateur**
