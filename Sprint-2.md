@@ -113,7 +113,7 @@ Remarques :
 
 - Le testing est toujours contraignant (besoin de 4 navigateurs), ça devrait être facilité dans le prochain sprint en passant des cookies aux sessions
 - PR acceptées qui n'étaient pas merge
-- Beaucoup de branches non supprimées alors que la PR était merge
+- Beaucoup de branches non supprimées alors que les PR étaient merge
 - Incertitude quant aux rendus et aux comportements des tâches
 
 ## Actions d'amélioration pour le prochain sprint : 
