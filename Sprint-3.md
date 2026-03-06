@@ -4,13 +4,18 @@
 
 *Sprint Goal* : Finalisation de la partie mission et amélioration global du site
 
-*Capacité de l'équipe* : totale
+*Capacité de l'équipe* : Hugo absent du 16/3 au 21/3
 
 # Daily
 
 ## 5/3
 
 - [All] Sprint planning
+
+## 6/3
+
+- [All] Sprint review + Sprint retrospective 
+- [Hugo] Modification du endpoint pour changer l'état de plusieurs missions à la fois
 
 
 ## Burnup chart final : 
