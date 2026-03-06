@@ -88,22 +88,45 @@ Remarques :
 
 ## Fonctionnalités présentées :
 
-- ... [OK/NOK]
+- Page boite à outils étudiants et professeur [OK]
+- Page validation mission [OK modulo modifications]
+- Page aide IA [OK]
+- Page progression équipe [OK modulo modifications]
 
 ## Feedback reçu :
 
-- ...
+- Le design final et les interactions utilisateurs seront à préciser dans les derniers sprints, le focus est sur les fonctionnalités
+- Le designer doit revenir vers nous avec des resources plus précises dans les prochaines semaines
+- Bonne progression sur le projet
 
 # Sprint Retrospective
 
 ## Ce qui s'est bien passé (keep) : 
 
-- ...
+- Sprint objectif rempli
+- Amélioration sur la répartition et la dépendance des tâches
+- Plus de temps a été mis sur le sprint planning et la compréhension des tâches, ce qui a permet d'avancer plus facilement et de mieux définir les tâches
+- Le testing de l'application a été rendu plus facile
+- La documentation aide à mieux comprendre les interactions entre le front et back
 
 ## Ce qui a posé problème : 
 
-- ...
+- Le testing est toujours contraignant (besoin de 4 navigateurs), ça devrait être facilité dans le prochain sprint en passant des cookies aux sessions
+- PR acceptées qui n'étaient pas merge
+- Beaucoup de branches non supprimées alors que la PR était merge
+- Incertitude quant aux rendus et aux comportements des tâches
 
 ## Actions d'amélioration pour le prochain sprint : 
 
-- ...
+- Politique de branching plus claire : une fois qu'une PR est approuvé, le créateur doit la merge
+- Politique de branching plus claire : une fois qu'une PR est merge, le créateur doit supprimer la branche
+- Poser des questions aux clients et lui demander de bien définir la tâche
+
+# Ressenti sur le Sprint : 
+
+- Hugo : 7/10
+- Mallory : 8/10
+- Erin : 8/10
+- Simon : 8/10
+- Taj : 7/10
+
