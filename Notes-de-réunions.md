@@ -1,5 +1,5 @@
 # 06/03/2026
-Objectif du Sprint n°3 : Finaliser la phase mission et préparer la phase décollage
+Objectif du Sprint n°3 : Finalisation de la partie mission et amélioration global du site
 
 ### Modifications à apporter sur le Sprint n°2
 * Si le temps le permet, mieux intégrer l'aide concernant les technologies d'IA
