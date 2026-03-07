@@ -1,3 +1,23 @@
+# 06/03/2026
+Objectif du Sprint n°3 : Finaliser la phase mission et préparer la phase décollage
+
+### Modifications à apporter sur le Sprint n°2
+* Si le temps le permet, mieux intégrer l'aide concernant les technologies d'IA
+* Page mission côté élèves :
+    * Il doit être possible de commencer plusieurs projets en même temps, sans devoir les terminer dans un ordre précis
+    * Afficher un badge "check" afin de différencier les missions disponibles des missions validées
+    * Lorsqu'une équipe invalide une mission, toute la suite du projet doit également être invalidée
+* Revoir le dashboard côté professeur afin que la barre de progression reste de taille fixe et remplacer le pourcentage par le nombre de missions réalisées sur le nombre total de missions
+* Lorsqu'une équipe valide une mission bonus, une popup accompagnée d’un son s’affiche sur le dashboard, avec le badge de l’équipe et le nom de la mission.
+
+### Éléments de réponse pour le Sprint n°3
+* Pour l'affichage des missions de chaque équipe sur le dashboard du professeur, nous utiliserons des onglets contenant le badge des équipes. Chaque onglet affichera les missions de l’équipe correspondante.
+* Lorsque la partie commence, une présentation textuelle s'affiche sur l'écran du professeur, ainsi qu'une présentation de l'équipe sur chaque appareil des élèves.
+* Lorsque toutes les équipes ont terminé leurs missions, le professeur aura la possibilité de démarrer la phase de décollage via un bouton. Cela affichera alors un formulaire permettant aux élèves d’encoder leurs ressources.
+
+### Remarque
+Le design du site sera retravaillé lors des derniers sprints.
+
 # 18/02/2026
 Objectif du Sprint n°2 : Gestion des missions (côté professeur et côté élèves)
 
