@@ -16,9 +16,13 @@
 
 - [All] Sprint review + Sprint retrospective 
 - [Hugo] Modification du endpoint pour changer l'état de plusieurs missions à la fois
+- [Erin] Configuration de React Query
 
 ## 7/3
 - [Hugo] Signaler fin partie mission au back + gros refactor back pour permettre les différentes phases
+
+## 8/03
+- [Erin] Mise en place de React Query + refactor
 
 ## Burnup chart final : 
 
