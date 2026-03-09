@@ -20,6 +20,7 @@
 
 ## 7/3
 - [Hugo] Signaler fin partie mission au back + gros refactor back pour permettre les différentes phases
+- [Simon] correction de la page mission suite au retour reçu lors du sprint review
 
 ## 8/03
 - [Erin] Mise en place de React Query + refactor
