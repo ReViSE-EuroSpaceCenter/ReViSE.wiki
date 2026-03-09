@@ -27,6 +27,7 @@
 
 ## 9/03
 - [Hugo] Modification backend pour permette à l'host de modifier l'état des missions + synchro front
+- [Erin] Mise en place de React Query + refactor (suite)
 
 ## Burnup chart final : 
 
