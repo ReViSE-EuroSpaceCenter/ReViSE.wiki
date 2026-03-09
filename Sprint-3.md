@@ -21,13 +21,16 @@
 ## 7/3
 - [Hugo] Signaler fin partie mission au back + gros refactor back pour permettre les différentes phases
 - [Simon] correction de la page mission suite au retour reçu lors du sprint review
+- [Mallory] Review + Début du stockage des ressources backend
 
 ## 8/03
 - [Erin] Mise en place de React Query + refactor
+- [Mallory] Fin du stockage des ressources backend
 
 ## 9/03
 - [Hugo] Modification backend pour permette à l'host de modifier l'état des missions + synchro front
 - [Erin] Mise en place de React Query + refactor (suite)
+- [Mallory] Testing du stockage des ressources backend + review
 
 ## Burnup chart final : 
 
