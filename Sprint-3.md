@@ -4,7 +4,7 @@
 
 *Sprint Goal* : Finalisation de la partie mission et amélioration global du site
 
-*Capacité de l'équipe* : Hugo absent du 16/3 au 21/3
+*Capacité de l'équipe* : All
 
 # Daily
 
@@ -24,6 +24,9 @@
 
 ## 8/03
 - [Erin] Mise en place de React Query + refactor
+
+## 9/03
+- [Hugo] Modification backend pour permette à l'host de modifier l'état des missions + synchro front
 
 ## Burnup chart final : 
 
