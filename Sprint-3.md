@@ -23,11 +23,11 @@
 - [Simon] correction de la page mission suite au retour reçu lors du sprint review
 - [Mallory] Review + Début du stockage des ressources backend
 
-## 8/03
+## 8/3
 - [Erin] Mise en place de React Query + refactor
 - [Mallory] Fin du stockage des ressources backend
 
-## 9/03
+## 9/3
 - [Hugo] Modification backend pour permette à l'host de modifier l'état des missions + synchro front
 - [Erin] Mise en place de React Query + refactor (suite)
 - [Mallory] Testing du stockage des ressources backend + review
