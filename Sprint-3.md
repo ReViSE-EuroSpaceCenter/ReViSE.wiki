@@ -31,9 +31,11 @@
 - [Hugo] Modification backend pour permette à l'host de modifier l'état des missions + synchro front
 - [Erin] Mise en place de React Query + refactor (suite)
 - [Mallory] Testing du stockage des ressources backend + review
+- [Simon] Review
 
 ## 11/3
 - [Erin] Mise en place de React Query + session storage + refactor (fin)
+- [Simon] review + bouton encodage des ressources (coté prof)
 
 ## Burnup chart final : 
 
