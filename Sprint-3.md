@@ -32,6 +32,9 @@
 - [Erin] Mise en place de React Query + refactor (suite)
 - [Mallory] Testing du stockage des ressources backend + review
 
+## 11/03
+- [Erin] Mise en place de React Query + session storage + refactor (fin)
+
 ## Burnup chart final : 
 
 Remarques :
