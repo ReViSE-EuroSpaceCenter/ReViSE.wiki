@@ -1,3 +1,7 @@
+## Swagger API
+
+Un Swagger décrit toutes les routes de l'API (requêtes + réponses) et peut-être trouver dans le repo du backend (plus d'infos dans le readme)
+
 ## Rejoindre un lobby (Diagramme de séquence)
 
 <img width="462" height="491" alt="joinLobbySeq drawio" src="https://github.com/user-attachments/assets/ae01c588-d927-48ae-870d-8eecb3c2632f" />
