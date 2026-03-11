@@ -36,6 +36,7 @@
 ## 11/3
 - [Erin] Mise en place de React Query + session storage + refactor (fin)
 - [Simon] review + bouton encodage des ressources (coté prof)
+- [Hugo] Ajouter un Swagger pour l'api + notification toutes les missions sont complétées
 
 ## Burnup chart final : 
 
