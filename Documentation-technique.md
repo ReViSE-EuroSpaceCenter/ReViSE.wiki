@@ -1,6 +1,6 @@
 ## Swagger API
 
-Un Swagger décrit toutes les routes de l'API (requêtes + réponses) et peut-être trouver dans le repo du backend (plus d'infos dans le readme)
+Un Swagger décrit toutes les routes de l'API (requêtes + réponses) et peut-être trouver dans le repo du backend (plus d'infos dans le [readme](https://github.com/ReViSE-EuroSpaceCenter/ReViSE-backend/blob/main/README.md))
 
 ## Rejoindre un lobby (Diagramme de séquence)
 
