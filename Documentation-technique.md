@@ -12,8 +12,7 @@ Fichier :
 
 ## Changement de l'état des missions (Diagramme de séquence)
 
-<img width="531" height="611" alt="missionStateUpdate" src="https://github.com/user-attachments/assets/4cc1b3de-2031-4893-9541-5ab305d9bd78" />
-
+<img width="532" height="611" alt="changeMissionState drawio" src="https://github.com/user-attachments/assets/818405fc-dd01-46d5-9600-0eda9dea1403" />
 
 Fichier : 
-[changeMissionState.drawio](https://github.com/user-attachments/files/25840192/changeMissionState.drawio)
+[changeMissionState.drawio](https://github.com/user-attachments/files/25927422/changeMissionState.drawio)
