@@ -33,10 +33,17 @@
 - [Mallory] Testing du stockage des ressources backend + review
 - [Simon] Review
 
+## 10/3
+- [Mallory] Début de refactoring PR + Gestion dependabot (front)
+
 ## 11/3
 - [Erin] Mise en place de React Query + session storage + refactor (fin)
 - [Simon] review + bouton encodage des ressources (coté prof)
 - [Hugo] Ajouter un Swagger pour l'api + notification toutes les missions sont complétées
+- [Mallory] Fin de refactoring PR + Début de la modale de présentation + review
+
+## 12/3
+- [Mallory] Fin de la modale de présentation
 
 ## Burnup chart final : 
 
