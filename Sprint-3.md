@@ -44,6 +44,10 @@
 
 ## 12/3
 - [Mallory] Fin de la modale de présentation
+- [Erin] Formulaire pour l'encodage des ressources 
+
+## 13/3 
+- [Erin] Formulaire pour l'encodage des ressources (fin) + page d'attente phase décollage
 
 ## Burnup chart final : 
 
