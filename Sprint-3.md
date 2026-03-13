@@ -48,6 +48,7 @@
 
 ## 13/3 
 - [Erin] Formulaire pour l'encodage des ressources (fin) + page d'attente phase décollage
+- [Hugo] Test UI du front + configuration Sonar/coverage + review
 
 ## Burnup chart final : 
 
