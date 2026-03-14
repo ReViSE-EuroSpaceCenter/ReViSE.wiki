@@ -51,6 +51,9 @@
 - [Hugo] Test UI du front + configuration Sonar/coverage + review
 - [Simon] Review + Tests front 
 
+## 14/3
+- [Simon] Review + amélioration du bouton fin de la phase mission et tests 
+
 ## Burnup chart final : 
 
 Remarques :
