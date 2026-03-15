@@ -50,9 +50,17 @@
 - [Erin] Formulaire pour l'encodage des ressources (fin) + page d'attente phase décollage
 - [Hugo] Test UI du front + configuration Sonar/coverage + review
 - [Simon] Review + Tests front 
+- [Taj] debut de l'us 77
 
 ## 14/3
 - [Simon] Review + amélioration du bouton fin de la phase mission et tests 
+- [Taj] Test coverage sur l'us 77
+
+## 15/3
+- [Taj] debut de l'us 66
+
+## 16/3
+- [Taj] suite de l'us 66
 
 ## Burnup chart final : 
 
