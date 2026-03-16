@@ -61,6 +61,7 @@
 
 ## 16/3
 - [Taj] suite de l'us 66
+- [Hugo] correction de bugs
 
 ## Burnup chart final : 
 
