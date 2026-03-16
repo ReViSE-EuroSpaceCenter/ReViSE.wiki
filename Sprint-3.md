@@ -59,6 +59,7 @@
 
 ## 15/3
 - [Taj] debut de l'us 66
+- [Mallory] Refactor utilisation de types|collections (backend) + Review
 
 ## 16/3
 - [Taj] suite de l'us 66
