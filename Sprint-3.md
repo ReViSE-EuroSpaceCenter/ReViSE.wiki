@@ -55,6 +55,7 @@
 ## 14/3
 - [Simon] Review + amélioration du bouton fin de la phase mission et tests 
 - [Taj] Test coverage sur l'us 77
+- [Erin] Tests pour les pages resources et launcher
 
 ## 15/3
 - [Taj] debut de l'us 66
@@ -62,6 +63,7 @@
 ## 16/3
 - [Taj] suite de l'us 66
 - [Hugo] correction de bugs
+- [Erin] Pop-up pour avertir le prof de la réalisation d'une mission bonus
 
 ## Burnup chart final : 
 
