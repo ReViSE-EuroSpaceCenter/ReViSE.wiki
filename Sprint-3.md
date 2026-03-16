@@ -65,6 +65,7 @@
 - [Taj] suite de l'us 66
 - [Hugo] correction de bugs + review
 - [Erin] Pop-up pour avertir le prof de la réalisation d'une mission bonus
+- [Simon] correction de bugs (front) + review
 
 ## Burnup chart final : 
 
