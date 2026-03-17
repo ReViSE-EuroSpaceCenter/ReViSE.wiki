@@ -67,6 +67,8 @@
 - [Erin] Pop-up pour avertir le prof de la réalisation d'une mission bonus
 - [Simon] correction de bugs (front) + review
 
+## 17/3
+- [Taj] finition de l'us 66 + coverage
 ## Burnup chart final : 
 
 Remarques :
