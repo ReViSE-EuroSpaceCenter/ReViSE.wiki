@@ -70,6 +70,8 @@
 ## 17/3
 - [Taj] finition de l'us 66 + coverage
 - [Erin] Code review
+- [Simon] Review
+
 
 ## 18/3
 - [Hugo] Review + Deploy
