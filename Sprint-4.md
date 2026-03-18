@@ -2,7 +2,7 @@
 
 # Sprint Planning
 
-*Sprint Goal* : Mettre en place la structure globale du projet (frontend + backend)
+*Sprint Goal* : Mettre en place la phase de décollage et améliorer la qualité globale du projet
 
 *Capacité de l'équipe* : totale
 
