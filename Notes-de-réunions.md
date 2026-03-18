@@ -1,3 +1,18 @@
+# 18/03/2026
+Objectif du Sprint n°4 : Mettre en place la phase de décollage et améliorer la qualité globale du projet
+
+### Modifications à apporter sur le Sprint n°3
+* Ajustements de certains textes
+
+### Éléments de réponse pour le Sprint n°4
+* Lors de la phase de décollage, un vaisseau progresse le long de la trajectoire en passant d’une étape à l’autre. À chaque étape, une description précise l’objectif, tandis que les missions bonus ou les symboles à collecter sont affichés et peuvent être validés une fois obtenus, permettant ainsi de passer à l’étape suivante.
+* L’encodage des ressources s’effectue à la fin de la phase de décollage, et non entre chaque étape de vol.
+* Lorsqu’une équipe n’a plus de ressources, la fin de partie est déclenchée directement, sans passer par la phase de décollage.
+* Ajout de statistiques globales (nombre de parties effectuées par mois et par an).
+
+### Remarque
+* Un test en conditions réelles est prévu le 31/03, de 9h30 à 12h30.
+
 # 06/03/2026
 Objectif du Sprint n°3 : Finalisation de la partie mission et amélioration global du site
 
