@@ -69,9 +69,12 @@
 
 ## 17/3
 - [Taj] finition de l'us 66 + coverage
+- [Erin] Code review
 
 ## 18/3
 - [Hugo] Review + Deploy
+- [Erin] Code review
+
 ## Burnup chart final : 
 
 <img width="989" height="444" alt="image" src="https://github.com/user-attachments/assets/91dc4b07-0d1a-4751-8fb3-a5cd6c996afa" />
