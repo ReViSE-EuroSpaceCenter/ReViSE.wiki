@@ -83,7 +83,7 @@
 <img width="989" height="444" alt="image" src="https://github.com/user-attachments/assets/91dc4b07-0d1a-4751-8fb3-a5cd6c996afa" />
 
 
-Remarques :
+Remarques : NA
 
 # Sprint Review
 
@@ -108,15 +108,26 @@ Remarques :
 
 ## Ce qui s'est bien passé (keep) : 
 
-- ...
+
+- [Sprint précédent] *Politique de branching plus claire : une fois qu'une PR est approuvée, le créateur doit la merge* - OK avec la politique
+- [Sprint précédent] *Politique de branching plus claire : une fois qu'une PR est merge, le créateur doit supprimer la branche* - OK avec la politique
+- [Sprint précédent] *Poser des questions aux clients et lui demander de bien définir la tâche* - Pas nécessaire dans ce sprint
+- [Sprint précédent] *Le testing est toujours contraignant (besoin de 4 navigateurs), ça devrait être facilité dans le prochain sprint en passant des cookies aux sessions* - Facilité avec les sessions mais difficile de faire mieux
+- [Sprint précédent] *Incertitude quant aux rendus et aux comportements des tâches* - difficile de faire mieux quant au context du projet
+
+- Sprint goal atteint
+- Bonne communication
+- Bonne entraide
 
 ## Ce qui a posé problème : 
 
-- ...
+- Tâche terminée trop tard dans le sprint, retardant la review / déploiement
+- Problème de communication frontend / backend
 
 ## Actions d'amélioration pour le prochain sprint : 
 
-- ...
+- Améliorer la communication et commencer les tâches plus tôt dans le sprint
+- La communication a directement été amélioré avec la présence d'un Swagger dans le backend pour décrire l'API
 
 ## Ressenti sur le Sprint : 
 - Hugo : 6
