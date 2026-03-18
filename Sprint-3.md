@@ -101,6 +101,7 @@ Remarques : NA
 - Bon avancement
 - Ne pas hésiter à revenir vers le client en cas de questions ou besoins de ressources
 - Il faudra prendre du temps dans les derniers sprints pour repenser le design et l'accessibilité (à voir avec la version physique)
+- Certains textes devront être retravaillés
 - Ne pas hésiter à revenir vers le scrum master en cas de questions (générale ou sur l'outil des pratiques)
 - Un test utilisateur sera organisé le 31/3, nous restons disponible pour répondre aux questions ou en cas d'assistance
 
