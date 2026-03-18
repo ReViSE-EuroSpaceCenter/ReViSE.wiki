@@ -89,11 +89,20 @@ Remarques :
 
 ## Fonctionnalités présentées :
 
-- ... [OK/NOK]
+- Présentation des équipes (professeur et étudiants) [OK]
+- Refonte graphique du dashboard professeur [OK]
+- Amélioration page mission étudiant (état, projet indépendant) [OK]
+- Page gestion mission professeur [OK]
+- Bouton décollage [OK]
+- Formulaire encodage des ressources + page de redirection [OK]
 
 ## Feedback reçu :
 
-- ...
+- Bon avancement
+- Ne pas hésiter à revenir vers le client en cas de questions ou besoins de ressources
+- Il faudra prendre du temps dans les derniers sprints pour repenser le design et l'accessibilité (à voir avec la version physique)
+- Ne pas hésiter à revenir vers le scrum master en cas de questions (générale ou sur l'outil des pratiques)
+- Un test utilisateur sera organisé le 31/3, nous restons disponible pour répondre aux questions ou en cas d'assistance
 
 # Sprint Retrospective
 
@@ -108,3 +117,10 @@ Remarques :
 ## Actions d'amélioration pour le prochain sprint : 
 
 - ...
+
+## Ressenti sur le Sprint : 
+- Hugo : 6
+- Mallorie : 7
+- Erin : 8
+- Simon : 7
+- Taj : 8
