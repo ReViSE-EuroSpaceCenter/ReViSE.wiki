@@ -74,6 +74,7 @@
 
 
 ## 18/3
+- [all] Sprint review
 - [Hugo] Review + Deploy
 - [Erin] Code review
 
