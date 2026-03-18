@@ -74,9 +74,9 @@
 
 
 ## 18/3
-- [all] Sprint review
+- [all] Sprint review + Sprint retro + Sprint planning
 - [Hugo] Review + Deploy
-- [Erin] Code review
+- [Erin] Code review 
 
 ## Burnup chart final : 
 
