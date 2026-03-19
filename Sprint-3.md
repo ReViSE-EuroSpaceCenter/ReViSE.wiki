@@ -71,12 +71,14 @@
 - [Taj] finition de l'us 66 + coverage
 - [Erin] Code review
 - [Simon] Review
+- [Mallory] Début du changement design dashboard
 
 
 ## 18/3
 - [all] Sprint review + Sprint retro + Sprint planning
 - [Hugo] Review + Deploy
 - [Erin] Code review 
+- [Mallory] Fin du changement design dashboard
 
 ## Burnup chart final : 
 
