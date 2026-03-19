@@ -134,7 +134,7 @@ Remarques : NA
 
 ## Ressenti sur le Sprint : 
 - Hugo : 6
-- Mallorie : 7
+- Mallory : 7
 - Erin : 8
 - Simon : 7
 - Taj : 8
