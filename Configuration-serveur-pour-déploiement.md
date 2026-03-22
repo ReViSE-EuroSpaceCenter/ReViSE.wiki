@@ -118,64 +118,55 @@ Fichier: nginx/nginx.conf
 events {}
 
 http {
+
+  ##
+  # HTTP → HTTPS
+  ##
   server {
     listen 80;
     server_name test-revise.org www.test-revise.org;
 
+    # Certbot
     location /.well-known/acme-challenge/ {
       root /var/www/certbot;
     }
 
-    location / {
-      return 301 https://$host$request_uri;
-    }
+    # Redirect to HTTPS
+    return 301 https://$host$request_uri;
   }
 
+  ##
+  # HTTPS SERVER
+  ##
   server {
     listen 443 ssl http2;
     server_name test-revise.org www.test-revise.org;
 
+    # SSL
     ssl_certificate     /etc/letsencrypt/live/test-revise.org/fullchain.pem;
     ssl_certificate_key /etc/letsencrypt/live/test-revise.org/privkey.pem;
-    ssl_protocols TLSv1.2 TLSv1.3;
-    ssl_prefer_server_ciphers off;
 
+    # Security headers
     add_header X-Frame-Options DENY always;
     add_header X-Content-Type-Options nosniff always;
     add_header X-XSS-Protection "1; mode=block" always;
     add_header Referrer-Policy strict-origin always;
 
-    # Frontend
-    location / {
-      proxy_pass http://frontend:3000;
-      proxy_set_header Host $host;
-      proxy_set_header X-Real-IP $remote_addr;
-      proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
-      proxy_set_header X-Forwarded-Proto $scheme;
-    }
+    ##
+    # ---------------------------
+    # GRAFANA (subpath)
+    # ---------------------------
+    ##
 
-    # Redirection simple pour /api sans slash
-    location = /api {
-      return 301 /api/;
-    }
-
-    # Proxy pour /api/
-    location /api/ {
-      proxy_pass http://backend:8080;
-      proxy_set_header Host $host;
-      proxy_set_header X-Real-IP $remote_addr;
-      proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
-      proxy_set_header X-Forwarded-Proto $scheme;
-    }
-
-    # Proxy pour Grafana
+    # Normalisation /grafana → /grafana/
     location = /grafana {
-      return 301 /grafana/;
+      return 302 /grafana/;
     }
 
+    # Proxy subpath
     location /grafana/ {
-      proxy_pass http://grafana:3000/;
-
+      proxy_pass http://grafana:3000;
+      
       proxy_set_header Host $host;
       proxy_set_header X-Real-IP $remote_addr;
       proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
@@ -184,34 +175,54 @@ http {
       proxy_redirect off;
     }
 
-    # WebSocket /ws (sans slash) - nécessaire pour l'init SockJS
+    ##
+    # ---------------------------
+    # API BACKEND
+    # ---------------------------
+    ##
+    location = /api {
+      return 302 /api/;
+    }
+
+    location /api/ {
+      proxy_pass http://backend:8080;
+      proxy_set_header Host $host;
+      proxy_set_header X-Real-IP $remote_addr;
+      proxy_set_header X-Forwarded-Proto https;
+    }
+
+    ##
+    # ---------------------------
+    # WEBSOCKETS
+    # ---------------------------
+    ##
     location /ws {
       proxy_pass http://backend:8080/ws;
 
       proxy_http_version 1.1;
       proxy_set_header Upgrade $http_upgrade;
       proxy_set_header Connection "upgrade";
-
-      proxy_set_header Host $host;
-      proxy_set_header X-Forwarded-Proto https;
-      proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
-
-      proxy_read_timeout 3600;
     }
 
-    # WebSocket & SockJS sous-routes: /ws/... (ex: /ws/info, /ws/<session>/xhr, ...)
     location /ws/ {
       proxy_pass http://backend:8080;
 
       proxy_http_version 1.1;
       proxy_set_header Upgrade $http_upgrade;
       proxy_set_header Connection "upgrade";
+    }
 
+    ##
+    # ---------------------------
+    # FRONTEND NEXTJS
+    # ---------------------------
+    ##
+    location / {
+      proxy_pass http://frontend:3000;
       proxy_set_header Host $host;
-      proxy_set_header X-Forwarded-Proto https;
+      proxy_set_header X-Real-IP $remote_addr;
       proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
-
-      proxy_read_timeout 3600;
+      proxy_set_header X-Forwarded-Proto https;
     }
   }
 }
