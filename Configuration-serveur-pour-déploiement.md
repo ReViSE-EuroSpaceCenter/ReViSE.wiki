@@ -168,13 +168,15 @@ http {
       proxy_set_header X-Forwarded-Proto $scheme;
     }
 
-    # Proxy pour /grafana/
+    # Proxy Grafana sous /grafana
     location /grafana/ {
-      proxy_pass http://grafana:3030;
+      proxy_pass http://grafana:3000/;
       proxy_set_header Host $host;
       proxy_set_header X-Real-IP $remote_addr;
       proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
       proxy_set_header X-Forwarded-Proto $scheme;
+
+      proxy_redirect off;
     }
 
     # WebSocket /ws (sans slash) - nécessaire pour l'init SockJS
