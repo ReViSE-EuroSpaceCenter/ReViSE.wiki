@@ -8,9 +8,11 @@
 
 # Daily
 
-## 19/3
+## 21/3
+- [Hugo] Mise en place de la partie statistique
 
-- ...
+## 22/3
+- [Hugo] Configuration statistique serveur production
 
 ## Burnup chart final : 
 
