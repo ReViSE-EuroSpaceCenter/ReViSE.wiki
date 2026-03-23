@@ -10,9 +10,11 @@
 
 ## 21/3
 - [Hugo] Mise en place de la partie statistique
+- [Simon] Refactor icon png vers svg
 
 ## 22/3
 - [Hugo] Configuration statistique serveur production
+- [Simon] Refactor test
 
 ## Burnup chart final : 
 
