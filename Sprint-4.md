@@ -16,6 +16,9 @@
 - [Hugo] Configuration statistique serveur production
 - [Simon] Refactor test
 
+## 23/03
+- [Simon] Refactor page dashboard ( + siderow)
+
 ## Burnup chart final : 
 
 Remarques :
