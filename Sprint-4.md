@@ -8,16 +8,25 @@
 
 # Daily
 
+## 20/3
+- [Erin] Maquettes Figma
+
 ## 21/3
 - [Hugo] Mise en place de la partie statistique
 - [Simon] Refactor icon png vers svg
+- [Erin] Refactor pages mission
 
 ## 22/3
 - [Hugo] Configuration statistique serveur production
 - [Simon] Refactor test
+- [Erin] Review
 
 ## 23/03
 - [Simon] Refactor page dashboard ( + siderow)
+- [Erin] Refactor pages mission (fin)
+
+## 24/3
+- [Erin] Refactor useEffect WS + SessionId & adaptation des tests
 
 ## Burnup chart final : 
 
