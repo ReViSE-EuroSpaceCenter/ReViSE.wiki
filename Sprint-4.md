@@ -27,6 +27,10 @@
 
 ## 24/3
 - [Erin] Refactor useEffect WS + SessionId & adaptation des tests
+- [Hugo] Test et comprehension Grafana
+
+## 25/3 
+- [Hugo] Conception graph tendance
 
 ## Burnup chart final : 
 
