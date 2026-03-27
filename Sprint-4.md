@@ -31,6 +31,10 @@
 
 ## 25/3 
 - [Hugo] Conception graph tendance
+- [Erin] Refactor page "Rejoindre une partie"
+
+## 26/3
+- [Erin] Refactor page "Démarrer une partie" + Ajout des badges des équipes
 
 ## Burnup chart final : 
 
