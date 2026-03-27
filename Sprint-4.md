@@ -28,10 +28,12 @@
 ## 24/3
 - [Erin] Refactor useEffect WS + SessionId & adaptation des tests
 - [Hugo] Test et comprehension Grafana
+- [Simon] Refactor png vers svg
 
 ## 25/3 
 - [Hugo] Conception graph tendance
 - [Erin] Refactor page "Rejoindre une partie"
+- [Simon] Refactor dashboard fin
 
 ## 26/3
 - [Erin] Refactor page "Démarrer une partie" + Ajout des badges des équipes
