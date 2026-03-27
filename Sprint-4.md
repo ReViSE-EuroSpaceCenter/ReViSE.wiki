@@ -34,10 +34,13 @@
 - [Hugo] Conception graph tendance
 - [Erin] Refactor page "Rejoindre une partie"
 - [Simon] Refactor dashboard fin
+- [Taj] debut de l'us 87 ajout de la partie textuel pour chaque checkpoint
 
 ## 26/3
 - [Erin] Refactor page "Démarrer une partie" + Ajout des badges des équipes
-
+- [Taj] suite de l'us 87 et ajout des testes de coverage
+## 27/3
+- [Taj] correction des erreur lié a l'us 87 
 ## Burnup chart final : 
 
 Remarques :
