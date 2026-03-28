@@ -39,8 +39,15 @@
 ## 26/3
 - [Erin] Refactor page "Démarrer une partie" + Ajout des badges des équipes
 - [Taj] suite de l'us 87 et ajout des testes de coverage
+
 ## 27/3
 - [Taj] correction des erreur lié a l'us 87 
+- [Erin] Testing
+
+## 28/3
+- [Erin] Code review + Transition entre la phase mission / décollage
+
+
 ## Burnup chart final : 
 
 Remarques :
