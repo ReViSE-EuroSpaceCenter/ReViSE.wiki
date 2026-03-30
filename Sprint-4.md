@@ -49,6 +49,9 @@
 - [Erin] Code review + Transition entre la phase mission / décollage
 - [Hugo] Refactoring backend
 
+## 30/3
+- [Hugo] Fix + déploiement
+
 
 ## Burnup chart final : 
 
