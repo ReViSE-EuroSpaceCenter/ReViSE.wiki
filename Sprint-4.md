@@ -63,6 +63,7 @@
 
 ## 31/03
 - [Simon] Review
+- [Hugo] Update documentation
 
 
 ## Burnup chart final : 
