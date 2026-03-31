@@ -2,6 +2,38 @@
 
 Un Swagger décrit toutes les routes de l'API (requêtes + réponses) et peut-être trouver dans le repo du backend (plus d'infos dans le [readme](https://github.com/ReViSE-EuroSpaceCenter/ReViSE-backend/blob/main/README.md))
 
+## Données par défaut 
+
+Deux lobby sont présents par défaut dans l'application afin de faciliter le testing de l'interface (uniquement disponible en local avec le profile `dev` activé dans le backend).
+
+### Informations sur les lobbies
+
+|             | Equipe 4 joueurs                     | Equipe 6 joueurs                    |
+| ----------- | ------------------------------------ | ----------------------------------- |
+| Lobby code  | AAAAAA                               | BBBBBB                              |
+| Host id     | 12345678-1234-1234-1234-4444444444f1 | 2345678-1234-1234-1234-6666666666f1 |
+
+
+### Informations sur les clients
+
+| Team Label  | Client id.                           |
+| ----------- | ------------------------------------ |
+| AERO        | 12345678-1234-1234-1234-0000000000c1 |
+| EXPE        | 12345678-1234-1234-1234-0000000000c2 |
+| GECO        | 12345678-1234-1234-1234-0000000000c3 |
+| MECA        | 12345678-1234-1234-1234-0000000000c4 |
+| COOP        | 12345678-1234-1234-1234-0000000000c5 |
+| MEDI        | 12345678-1234-1234-1234-0000000000c6 |
+
+Attention, les équipes `GECO` et `MEDI` ne sont disponible que dans le lobby à 6 équipes.
+
+### Exemple de routes 
+
+Pour l'host, accédez au lobby via : https://test-revise.org/teacher/game/{lobby code}
+
+Pour les clients, accédez au lobby via : https://test-revise.org/student/game/{lobby code}/{ team label}
+
+
 ## Rejoindre un lobby (Diagramme de séquence)
 
 <img width="462" height="491" alt="joinLobbySeq drawio" src="https://github.com/user-attachments/assets/ae01c588-d927-48ae-870d-8eecb3c2632f" />
