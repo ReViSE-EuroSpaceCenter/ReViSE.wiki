@@ -52,9 +52,17 @@
 ## 28/3
 - [Erin] Code review + Transition entre la phase mission / décollage
 - [Hugo] Refactoring backend
+- [Simon] Review
+
+## 29/03
+- [Simon] Refactor structure api mission
 
 ## 30/3
 - [Hugo] Fix + déploiement
+- [Simon] Refactor structure api mission fin 
+
+## 31/03
+- [Simon] Review
 
 
 ## Burnup chart final : 
