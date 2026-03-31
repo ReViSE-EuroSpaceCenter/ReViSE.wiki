@@ -20,6 +20,7 @@
 - [Hugo] Configuration statistique serveur production
 - [Simon] Refactor test
 - [Erin] Review
+- [Mallory] Review
 
 ## 23/03
 - [Simon] Refactor page dashboard ( + siderow)
@@ -29,16 +30,19 @@
 - [Erin] Refactor useEffect WS + SessionId & adaptation des tests
 - [Hugo] Test et comprehension Grafana
 - [Simon] Refactor png vers svg
+- [Mallory] Début de la page décollage + dépendabot
 
 ## 25/3 
 - [Hugo] Conception graph tendance
 - [Erin] Refactor page "Rejoindre une partie"
 - [Simon] Refactor dashboard fin
 - [Taj] debut de l'us 87 ajout de la partie textuel pour chaque checkpoint
+- [Mallory] Travail d'animation de la page décollage
 
 ## 26/3
 - [Erin] Refactor page "Démarrer une partie" + Ajout des badges des équipes
 - [Taj] suite de l'us 87 et ajout des testes de coverage
+- [Mallory] Ajout de modale de présentation de la page décollage
 
 ## 27/3
 - [Taj] correction des erreur lié a l'us 87 
