@@ -68,7 +68,10 @@
 
 ## Burnup chart final : 
 
+<img width="983" height="427" alt="image" src="https://github.com/user-attachments/assets/2d7f8195-5840-4475-8c54-9733bc6c8dda" />
+
 Remarques :
+- Nous avons décomposé la phase de décollage en sous tâches plus petites qu'il a fallu combiner à la fin du sprint. Nous devions donc attendre la fin du sprint pour tout combiner et fermer les tâches, expliquant le pic en fin de sprint
 
 # Sprint Review
 
