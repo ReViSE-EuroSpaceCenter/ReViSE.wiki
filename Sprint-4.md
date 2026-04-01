@@ -64,6 +64,7 @@
 ## 31/03
 - [Simon] Review
 - [Hugo] Update documentation
+- [Erin] Page étape phase décollage
 
 
 ## Burnup chart final : 
