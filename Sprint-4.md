@@ -78,22 +78,41 @@ Remarques :
 
 ## Fonctionnalités présentées :
 
-- ... [OK/NOK]
+- Amélioration design [OK]
+- Statistique [OK]
+- Phase de décollage [OK]
 
 ## Feedback reçu :
 
-- ...
+- Le client doit revenir vers nous pour les textes globaux
+- Le client doit revenir vers nous pour les textes des espèces
+- Le client doit revenir vers nous concernant les infos de déploiement
+- Le test utilisateur du mardi 31/3 a été reporté
+- D'autres tests utilisateur seront effectués le mardi 7/4 et 8/4
+- Le dernier sprint sera consacré à une phase d'amélioration visuel
+- Les statistiques ne devront pas être plus détaillées qu'actuellement
 
 # Sprint Retrospective
 
 ## Ce qui s'est bien passé (keep) : 
 
-- ...
+- [Sprint précédent] *Tâche terminée trop tard dans le sprint, retardant la review / déploiement* - problème toujours présent, surtout à cause de la charge des cours sur le côté (échéance à rendre)
+- [Sprint précédent] *Problème de communication frontend / backend* - la mise en place d'un swagger facilite la communication 
+- Sprint goal accompli
+- La communication avec le designer s'est bien passée
 
 ## Ce qui a posé problème : 
 
-- ...
+- Problème sur la review de certaines tâches, mauvaise qualité logiciel et trop de retour sur la même tâche
+- Mauvaise compréhension de la technologie pour certains membres de l'équipe
 
 ## Actions d'amélioration pour le prochain sprint : 
 
-- ...
+- Donner des tâches plus précises et locales pour mieux comprendre la technologies (résolution de bugs)
+
+## Ressenti sur le Sprint :
+- Hugo : 7
+- Mallory : 6,5
+- Erin : 7
+- Simon : 7,5
+- Taj : 5
