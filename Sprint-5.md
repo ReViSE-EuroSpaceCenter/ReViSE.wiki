@@ -11,7 +11,11 @@
 ## 2/4
 - [All] Sprint review + sprint retro + sprint planning
 
-- ...
+## 3/4
+- [Hugo] Backend fin de partie + état de jeu
+
+## 4/4
+- [Hugo] Resource handling
 
 
 ## Burnup chart final : 
