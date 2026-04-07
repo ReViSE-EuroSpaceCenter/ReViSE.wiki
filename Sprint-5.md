@@ -16,6 +16,10 @@
 
 ## 4/4
 - [Hugo] Resource handling
+- [Erin] Déplacement du formulaire ressources 
+
+## 7/4
+- [Erin] Déplacement du formulaire ressources (suite)
 
 
 ## Burnup chart final : 
