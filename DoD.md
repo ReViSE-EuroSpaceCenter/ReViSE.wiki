@@ -10,3 +10,5 @@
 - Le code a été review par au moins 1 pair
 - La PR a été merge **par le créateur**, une fois approuvée par la review
 - La branche de la PR merge a été supprimée **par le créateur**
+- La PR doit être proposé au minimum 2 jours avant le sprint review
+- La PR doit justifier son utilité et mentionner la issue qu'elle résout 
