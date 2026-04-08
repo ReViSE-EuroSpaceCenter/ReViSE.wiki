@@ -21,6 +21,8 @@
 ## 7/4
 - [Erin] Déplacement du formulaire ressources (suite) + correction tests
 
+## 8/4
+- [Hugo] Ajout d'un controller intermédiaire (launcher)
 
 ## Burnup chart final : 
 
