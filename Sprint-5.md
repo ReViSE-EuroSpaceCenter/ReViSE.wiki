@@ -16,13 +16,23 @@
 
 ## 4/4
 - [Hugo] Resource handling
-- [Erin] Déplacement du formulaire ressources 
+- [Erin] Déplacement du formulaire ressources
+- [Simon] Ajout page de fin
+
+## 5/4
+- [Simon] gestion redirection des pages (pour la fin de partie) + tests
+
 
 ## 7/4
 - [Erin] Déplacement du formulaire ressources (suite) + correction tests
 
 ## 8/4
 - [Hugo] Ajout d'un controller intermédiaire (launcher)
+- [Simon] Ajout page game over
+
+## 9/4
+- [Simon] Review
+
 
 ## Burnup chart final : 
 
