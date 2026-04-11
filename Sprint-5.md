@@ -28,10 +28,12 @@
 
 ## 8/4
 - [Hugo] Ajout d'un controller intermédiaire (launcher)
+- [Taj] Correction du bug de lobby code
 - [Simon] Ajout page game over
 
 ## 9/4
 - [Simon] Review
+- [Taj] Correction de la page lobby code suite a la review
 - [Erin] Code review
 
 ## 10/4
@@ -39,6 +41,7 @@
 
 ## 11/4
 - [Erin] Testing
+- [Taj] Correction du bug page mission teacher + bug page infos decollage
 
 
 ## Burnup chart final : 
