@@ -32,6 +32,13 @@
 
 ## 9/4
 - [Simon] Review
+- [Erin] Code review
+
+## 10/4
+- [Erin] Redirection suite aux 409
+
+## 11/4
+- [Erin] Testing
 
 
 ## Burnup chart final : 
