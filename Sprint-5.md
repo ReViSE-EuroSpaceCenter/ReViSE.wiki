@@ -42,6 +42,7 @@
 ## 11/4
 - [Erin] Testing
 - [Taj] Correction du bug page mission teacher + bug page infos decollage
+- [Simon] correction et fin gestion fin de partie + tests (+ code review)
 
 
 ## Burnup chart final : 
