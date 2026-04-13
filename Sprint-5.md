@@ -10,6 +10,7 @@
 
 ## 2/4
 - [All] Sprint review + sprint retro + sprint planning
+- [Mallory] Changement de la logique du calcul du score et des ressources
 
 ## 3/4
 - [Hugo] Backend fin de partie + état de jeu
@@ -18,23 +19,29 @@
 - [Hugo] Resource handling
 - [Erin] Déplacement du formulaire ressources
 - [Simon] Ajout page de fin
+- [Mallory] Début de la page discover 
 
 ## 5/4
 - [Simon] gestion redirection des pages (pour la fin de partie) + tests
 
+## 6/4
+- [Mallory] Travail sur la page discover 
 
 ## 7/4
 - [Erin] Déplacement du formulaire ressources (suite) + correction tests
+- [Mallory] Dependabot + fin de la page discover
 
 ## 8/4
 - [Hugo] Ajout d'un controller intermédiaire (launcher)
 - [Taj] Correction du bug de lobby code
 - [Simon] Ajout page game over
+- [Mallory] Ajout test pour la page discover
 
 ## 9/4
 - [Simon] Review
 - [Taj] Correction de la page lobby code suite a la review
 - [Erin] Code review
+- [Mallory] Ajout des ressources dans la page discover
 
 ## 10/4
 - [Erin] Redirection suite aux 409
@@ -43,9 +50,13 @@
 - [Erin] Testing
 - [Taj] Correction du bug page mission teacher + bug page infos decollage
 - [Simon] correction et fin gestion fin de partie + tests (+ code review)
+- [Mallory] Code review
 
 ## 12/4
 - [Erin] Code review
+
+## 12/4
+- [Mallory] Dependabot
 
 ## Burnup chart final : 
 
