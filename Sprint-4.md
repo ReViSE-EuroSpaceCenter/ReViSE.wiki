@@ -48,23 +48,28 @@
 - [Taj] correction des erreur lié a l'us 87 
 - [Erin] Testing
 - [Hugo] Refactoring backend
+- [Mallory] Ajout de texte + amélioration de l'animation des steps
 
 ## 28/3
 - [Erin] Code review + Transition entre la phase mission / décollage
 - [Hugo] Refactoring backend
 - [Simon] Review
+- [Mallory] Ajout de test pour le front
 
 ## 29/03
 - [Simon] Refactor structure api mission
+- [Mallory] Merge + correction 
 
 ## 30/3
 - [Hugo] Fix + déploiement
 - [Simon] Refactor structure api mission fin 
+- [Mallory] Correction DTO + création et setup page des steps du launcher 
 
 ## 31/03
 - [Simon] Review
 - [Hugo] Update documentation
 - [Erin] Page étape phase décollage
+- [Mallory] Patch de correction front
 
 
 ## Burnup chart final : 
