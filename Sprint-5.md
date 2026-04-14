@@ -56,8 +56,11 @@
 - [Erin] Code review
 - [Taj] Correction suite a la review
 
-## 12/4
+## 13/4
 - [Mallory] Dependabot
+
+## 14/4
+- [Erin] Fix scroll page décollage
 
 ## Burnup chart final : 
 
