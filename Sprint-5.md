@@ -54,6 +54,7 @@
 
 ## 12/4
 - [Erin] Code review
+- [Taj] Correction suite a la review
 
 ## 12/4
 - [Mallory] Dependabot
