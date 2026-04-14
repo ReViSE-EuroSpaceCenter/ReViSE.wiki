@@ -55,6 +55,7 @@
 ## 12/4
 - [Erin] Code review
 - [Taj] Correction suite a la review
+- [Hugo] Déploiement
 
 ## 13/4
 - [Mallory] Dependabot
