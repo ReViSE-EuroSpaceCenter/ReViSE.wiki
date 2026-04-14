@@ -61,6 +61,7 @@
 
 ## 14/4
 - [Erin] Fix scroll page décollage
+- [Simon] code review
 
 ## Burnup chart final : 
 
