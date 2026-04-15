@@ -81,27 +81,30 @@ Remarques :
 
 ## Fonctionnalités présentées :
 
-- ... [OK/NOK]
+- Découverte des espèces [OK]
+- Fin du jeu [OK]
 
 ## Feedback reçu :
 
-- ...
+- Bonne évolution
+- Les deux prochaines semaines (semaines de Pâques) vont permettre aux clients de parcourir le projet afin d'identifier différentes améliorations UI/UX
+- Le dernier sprint sera organisé autour du déploiement sur le serveur du client et sur l'amélioration UI/UX
 
 # Sprint Retrospective
 
 ## Ce qui s'est bien passé (keep) : 
 
-- [Sprint précédent] *Problème sur la review de certaines tâches, mauvaise qualité logiciel et trop de retour sur la même tâche* - aa
-- [Sprint précédent] *Mauvaise compréhension de la technologie pour certains membres de l'équipe* - aa
+- [Sprint précédent] *Problème sur la review de certaines tâches, mauvaise qualité logiciel et trop de retour sur la même tâche* - définir de petites tâches plus ciblées a permis de faciliter la review et de protéger la qualité du code
+- [Sprint précédent] *Mauvaise compréhension de la technologie pour certains membres de l'équipe* - définir de petites tâches plus ciblées a permis de faciliter la compréhension du code et de la technologie
 - Sprint goal accompli 
 
 ## Ce qui a posé problème : 
 
-- ...
+- RAS
 
 ## Actions d'amélioration pour le prochain sprint : 
 
-- ...
+- Continuer sur notre lancée et améliorer ce qui a pu poser problème sur les sprints précédents
 
 ## Ressenti sur le Sprint :
 - Hugo : 8
