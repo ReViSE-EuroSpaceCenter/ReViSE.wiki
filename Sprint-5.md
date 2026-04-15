@@ -65,6 +65,7 @@
 - [Simon] code review
 
 ## 15/4
+- [All] Sprint review
 - [Hugo] Deploiement
 
 ## Burnup chart final : 
