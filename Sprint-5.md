@@ -64,7 +64,13 @@
 - [Erin] Fix scroll page décollage
 - [Simon] code review
 
+## 15/4
+- [Hugo] Deploiement
+
 ## Burnup chart final : 
+
+<img width="982" height="437" alt="image" src="https://github.com/user-attachments/assets/2280ac73-d487-45e5-b48c-65bfcb2062f8" />
+
 
 Remarques :
 
