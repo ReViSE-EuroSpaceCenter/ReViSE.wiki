@@ -74,6 +74,9 @@
 
 Remarques :
 
+- L'implémentation de la jauge a demandé un certain temps de conception, expliquant la croissance milieu de sprint
+- Certains membres de l'équipe n'étaient pas présent le premier weekend (échéance) expliquant l'avancé en milieu de sprint
+
 # Sprint Review
 
 ## Fonctionnalités présentées :
