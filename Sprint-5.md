@@ -91,7 +91,9 @@ Remarques :
 
 ## Ce qui s'est bien passé (keep) : 
 
-- ...
+- [Sprint précédent] *Problème sur la review de certaines tâches, mauvaise qualité logiciel et trop de retour sur la même tâche* - aa
+- [Sprint précédent] *Mauvaise compréhension de la technologie pour certains membres de l'équipe* - aa
+- Sprint goal accompli 
 
 ## Ce qui a posé problème : 
 
