@@ -100,3 +100,10 @@ Remarques :
 ## Actions d'amélioration pour le prochain sprint : 
 
 - ...
+
+## Ressenti sur le Sprint :
+- Hugo : 8
+- Mallory : 8
+- Erin : 7
+- Simon : 7
+- Taj : 7
