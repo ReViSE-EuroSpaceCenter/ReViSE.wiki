@@ -1,4 +1,4 @@
-*Date* : 30/4 → 6/5
+*Date* : 4/5 → 12/5
 
 # Sprint Planning
 
