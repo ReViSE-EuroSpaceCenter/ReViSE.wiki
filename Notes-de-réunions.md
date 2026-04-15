@@ -1,3 +1,9 @@
+# 02/04/2026
+Objectif du Sprint n°5 : Mettre en place la phase des espèces
+
+### Modifications à apporter sur le Sprint n°4
+* Déplacer le formulaire des ressources pour les demander après la phase décollage
+
 # 18/03/2026
 Objectif du Sprint n°4 : Mettre en place la phase de décollage et améliorer la qualité globale du projet
 
