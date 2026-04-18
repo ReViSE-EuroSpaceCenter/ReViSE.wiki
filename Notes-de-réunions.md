@@ -1,3 +1,14 @@
+# 15/04/2026
+Objectif du Sprint n°6 : Adaptations visuelles et déploiement
+
+### Textes manquants :
+* Textes de fin de partie, selon qu’elle soit réussie, abandonnée ou qu’aucune espèce n’ait été découverte.
+* Texte de présentation de la phase décollage
+
+### Prochaines réunions :
+* 4/05/2026 à 14h : Sprint planning en présentiel
+* 12/05/2026 à 11h30 : Sprint review
+
 # 02/04/2026
 Objectif du Sprint n°5 : Mettre en place la phase des espèces
 
