@@ -88,10 +88,10 @@ newgrp docker
 ├── nginx/
 │   └── nginx.conf
 │
-├── ReViSE-Backend/
+├── ReViSE-backend/
 │   └── Dockerfile
 │
-└── ReViSE-Frontend/
+└── ReViSE-frontend/
     └── Dockerfile
 ```
 
