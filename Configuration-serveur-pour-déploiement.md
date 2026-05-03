@@ -50,7 +50,7 @@ sudo ufw status
 
 ## (Optionnel) Désactiver Apache
 
-Si Apache tourne déjà sur le serveur, il faut le désactiver pour éviter qu'il occupe le port quand la machine redémarre 👍 
+Si Apache tourne déjà sur le serveur, il faut le désactiver pour éviter qu'il occupe le port quand la machine redémarre : 
 
 ```
 systemctl disable apache2
