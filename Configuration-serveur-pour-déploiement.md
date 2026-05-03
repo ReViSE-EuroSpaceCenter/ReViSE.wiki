@@ -48,6 +48,15 @@ sudo ufw enable
 sudo ufw status
 ```
 
+## (Optionnel) Désactiver Apache
+
+Si Apache tourne déjà sur le serveur, il faut le désactiver pour éviter qu'il occupe le port quand la machine redémarre 👍 
+
+```
+systemctl disable apache2
+systemctl stop apache2
+```
+
 ## Installation Docker & Docker Compose
 ```bash 
 # Add Docker's official GPG key:
