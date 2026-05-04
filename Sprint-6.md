@@ -2,13 +2,13 @@
 
 # Sprint Planning
 
-*Sprint Goal* : Mettre en place la structure globale du projet (frontend + backend)
+*Sprint Goal* :  Adaptations visuelles et déploiement
 
 *Capacité de l'équipe* : totale
 
 # Daily
 
-## 30/4
+## 4/5 : [All] Sprint planning
 
 - ...
 
