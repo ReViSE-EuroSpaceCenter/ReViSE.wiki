@@ -8,9 +8,8 @@
 
 # Daily
 
-## 4/5 : [All] Sprint planning
-
-- ...
+## 4/5
+-  [All] Sprint planning
 
 ## Burnup chart final : 
 
