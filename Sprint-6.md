@@ -8,6 +8,10 @@
 
 # Daily
 
+## Avant le sprint
+
+- [Hugo] Configuration et déploiement de la dernière version de l'app sur le serveur client
+
 ## 4/5
 -  [All] Sprint planning
 
