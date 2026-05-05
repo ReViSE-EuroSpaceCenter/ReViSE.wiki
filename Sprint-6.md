@@ -15,6 +15,9 @@
 ## 4/5
 -  [All] Sprint planning
 
+## 5/5
+- [Erin] Changement des textes en fonction du document fourni
+
 ## Burnup chart final : 
 
 Remarques :
