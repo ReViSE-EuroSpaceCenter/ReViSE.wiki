@@ -1,3 +1,6 @@
+# 04/05/2026
+Lors de cette réunion, le client a présenté les adaptations visuelles souhaitées. Nous avons également recensé les problèmes rencontrés durant la phase de test client. L’ensemble de ces éléments a ensuite été priorisé et consigné dans le backlog.
+
 # 15/04/2026
 Objectif du Sprint n°6 : Adaptations visuelles et déploiement
 
