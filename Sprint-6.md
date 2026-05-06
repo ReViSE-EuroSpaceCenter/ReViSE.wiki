@@ -18,6 +18,9 @@
 ## 5/5
 - [Erin] Changement des textes en fonction du document fourni
 
+## 6/5
+- [Hugo] Changement de la stack de police
+
 ## Burnup chart final : 
 
 Remarques :
