@@ -20,6 +20,7 @@
 
 ## 6/5
 - [Hugo] Changement de la stack de police
+- [Erin] Ajout du bandeau pour avertir de ne pas fermer l'onglet en cours de partie
 
 ## Burnup chart final : 
 
