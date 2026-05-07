@@ -21,9 +21,11 @@
 ## 6/5
 - [Hugo] Changement de la stack de police
 - [Erin] Ajout du bandeau pour avertir de ne pas fermer l'onglet en cours de partie
+- [Simon] Modifications de boutons + code review
 
 ## 7/5
 - [Erin] Refactor de la page home + ajout des badges des équipes dans le header
+- [Simon] code review 
 
 ## Burnup chart final : 
 
