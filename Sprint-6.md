@@ -26,10 +26,16 @@
 ## 7/5
 - [Erin] Refactor de la page home + ajout des badges des équipes dans le header
 - [Simon] code review 
+
 ## 8/5
 - [Taj] Debut de l'us 124
+- [Hugo] Déploiement et fix
+
+
 ## 9/5
 - [Taj] Suite de l'us 124
+- [Hugo] Review
+
 ## Burnup chart final : 
 
 Remarques :
