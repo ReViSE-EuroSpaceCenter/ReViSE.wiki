@@ -30,11 +30,12 @@
 ## 8/5
 - [Taj] Debut de l'us 124
 - [Hugo] Déploiement et fix
-
+- [Erin] Changement des icones (favicon & partenaires)
 
 ## 9/5
 - [Taj] Suite de l'us 124
 - [Hugo] Review
+- [Erin] Correction du style
 
 ## Burnup chart final : 
 
