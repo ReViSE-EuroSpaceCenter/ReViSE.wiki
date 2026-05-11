@@ -42,8 +42,14 @@
 ## 11/5
 - [Simon] code review
 - [Taj] Correction du formats 
+- [Hugo] Déploiement + Review
+
+## 12/5
+- [All] Sprint Review + Sprint Retro
 
 ## Burnup chart final : 
+
+<img width="982" height="435" alt="image" src="https://github.com/user-attachments/assets/7beec4f1-c5c2-4ff5-8977-a411a71bbc0a" />
 
 Remarques :
 
