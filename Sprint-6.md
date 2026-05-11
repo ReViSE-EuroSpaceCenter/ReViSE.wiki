@@ -2,7 +2,7 @@
 
 # Sprint Planning
 
-*Sprint Goal* :  Adaptations visuelles et déploiement
+*Sprint Goal* :  Adaptations visuelles et déploiement serveur client
 
 *Capacité de l'équipe* : totale
 
