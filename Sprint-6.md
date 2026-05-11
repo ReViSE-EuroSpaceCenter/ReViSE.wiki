@@ -37,10 +37,11 @@
 - [Hugo] Review
 - [Erin] Correction du style
 - [Simon] code review
-
+## 10/5
+- [Taj] Correction des erreurs + mise en forme de la page des credits 
 ## 11/5
 - [Simon] code review
-
+- [Taj] Correction du formats 
 
 ## Burnup chart final : 
 
