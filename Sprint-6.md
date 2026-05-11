@@ -36,6 +36,11 @@
 - [Taj] Suite de l'us 124
 - [Hugo] Review
 - [Erin] Correction du style
+- [Simon] code review
+
+## 11/5
+- [Simon] code review
+
 
 ## Burnup chart final : 
 
