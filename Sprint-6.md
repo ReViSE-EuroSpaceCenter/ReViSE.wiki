@@ -53,6 +53,9 @@
 
 Remarques :
 
+- N'ayant qu'une semaine pour le sprint, on a beaucoup avancé au début pour être sûr de tout finir à temps (expliquant le pic au début du sprint)
+- Par la suite le sprint a un peu stagné le temps d'attendre les différents retours client
+
 # Sprint Review
 
 ## Fonctionnalités présentées :
