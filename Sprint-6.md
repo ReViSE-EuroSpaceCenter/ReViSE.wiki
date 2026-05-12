@@ -14,9 +14,11 @@
 
 ## 4/5
 -  [All] Sprint planning
+- [Mallory] Dependabot
 
 ## 5/5
 - [Erin] Changement des textes en fonction du document fourni
+- [Mallory] Changement emoji vaisseau, ajout logo WR, début refactor page décollage + review
 
 ## 6/5
 - [Hugo] Changement de la stack de police
@@ -26,23 +28,28 @@
 ## 7/5
 - [Erin] Refactor de la page home + ajout des badges des équipes dans le header
 - [Simon] code review 
+- [Mallory] Ajout contraste vaisseau + review
 
 ## 8/5
 - [Taj] Debut de l'us 124
 - [Hugo] Déploiement et fix
 - [Erin] Changement des icones (favicon & partenaires)
+- [Mallory] correction bug communication multi-device
 
 ## 9/5
 - [Taj] Suite de l'us 124
 - [Hugo] Review
 - [Erin] Correction du style
 - [Simon] code review
+
 ## 10/5
 - [Taj] Correction des erreurs + mise en forme de la page des credits 
+
 ## 11/5
 - [Simon] code review
 - [Taj] Correction du formats 
 - [Hugo] Déploiement + Review
+- [Mallory] Dependabot
 
 ## 12/5
 - [All] Sprint Review + Sprint Retro
