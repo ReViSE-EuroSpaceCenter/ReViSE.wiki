@@ -67,22 +67,44 @@ Remarques :
 
 ## Fonctionnalités présentées :
 
-- ... [OK/NOK]
+- Améliorations visuelles header [OK]
+- Améliorations visuelles globales au site [OK]
+- Améliorations visuelles page d'acceuil [OK]
+- Améliorations textes [OK]
+- Déploiement serveur client [OK]
+- Gestion déconnexion [OK]
+- Deuxième pop-up avant décollage [OK]
+- Bouton resources voyage [OK]
+- Crédit [OK]
+
 
 ## Feedback reçu :
 
-- ...
+- Bon travail, le rendu visuel donne mieux
+- L'application sera testée en situation réel dès la semaine du 18
+- L'ajout d'issue / bug report peut se faire directement via le projet GitHub
 
 # Sprint Retrospective
 
 ## Ce qui s'est bien passé (keep) : 
 
-- ...
+- Sprint goal clair et réalisable
+- Objectif atteint 
+- Bons échanges entre le designer, l'it et le client
+- Bonne répartition des tâches
+- Tâches ciblées et plus précise
 
 ## Ce qui a posé problème : 
 
-- ...
+- Sprint plus court, il a fallu s'adapter et bien planifier le travail de chacun
 
 ## Actions d'amélioration pour le prochain sprint : 
 
-- ...
+- RAS
+
+## Ressenti sur le Sprint :
+- Hugo : 8
+- Mallory : 8
+- Erin : 8
+- Simon : 7
+- Taj : 8
