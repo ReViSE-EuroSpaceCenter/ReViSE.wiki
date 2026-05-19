@@ -1,1 +1,41 @@
-Welcome to the ReViSE wiki!
+# Welcome to the ReViSE wiki!
+
+## Architecture
+
+ReViSE repose sur une architecture **client-serveur**, pensée pour garantir une communication fluide et une synchronisation en temps réel entre les différentes équipes participant à une même partie.
+
+Le **frontend** correspond à l’interface utilisée par chaque équipe. Chaque session de jeu fonctionne comme un client indépendant connecté au serveur central.
+
+Le **backend** centralise la logique métier : gestion des parties, synchronisation de l’état du jeu entre les participants, et isolation stricte des différentes sessions afin de garantir sécurité et cohérence.
+
+La communication entre le frontend et le backend repose sur deux mécanismes complémentaires :
+
+- **WebSockets** pour les échanges en temps réel : progression du jeu, mises à jour d’état et synchronisation instantanée ;
+- **API REST** pour les actions ponctuelles comme créer ou rejoindre une partie.
+
+Enfin, aucune **base de données persistante** n’est actuellement nécessaire. L’application stocke volontairement un minimum d’informations, uniquement pendant la durée d’une session, afin de limiter la complexité technique et de respecter la confidentialité des utilisateurs.
+
+---
+
+## Choix technologiques
+
+### Frontend — Next.js (TypeScript)
+
+Le frontend a été développé avec **Next.js** et **TypeScript** afin de bénéficier d’un environnement moderne, performant et adapté au développement d’interfaces web dynamiques.
+
+Ce choix apporte plusieurs avantages :
+
+- **Structure claire et maintenable** grâce au typage statique de TypeScript ;
+- **Excellente expérience de développement** avec routing intégré, composants réutilisables et hot reload ;
+- **Bonnes performances** grâce aux optimisations natives de Next.js.
+
+### Backend — Spring Boot (Java)
+
+Le backend repose sur **Spring Boot**. Ce choix répond à une double motivation : utiliser une technologie robuste pour gérer la logique serveur, tout en explorant un framework que nous n’avions pas encore eu l’occasion d’utiliser.
+
+Bien que d’autres solutions comme **.NET** ou **FastAPI** aient été envisagées, Spring Boot s’est imposé grâce à :
+
+- **Sa robustesse et sa fiabilité** pour le développement d’API REST ;
+- **Son architecture claire et scalable**, adaptée à un projet évolutif ;
+- **Son écosystème complet**, notamment pour la sécurité et les tests ;
+- **Sa forte adoption en entreprise**, qui en fait une technologie pertinente à maîtriser.
