@@ -48,3 +48,7 @@ Fichier :
 
 Fichier : 
 [changeMissionState.drawio](https://github.com/user-attachments/files/25927422/changeMissionState.drawio)
+
+## Monitoring
+
+Du monitoring est mis en place via Prometheus pour la collecte de certaines métriques (par exemple le nombre de parties créées) et Grafana pour leur visualisation, offrant une supervision en temps réel des performances et de l’état du système.
