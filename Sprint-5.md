@@ -101,7 +101,7 @@ Remarques :
 
 ## Ce qui a posé problème : 
 
-- RAS
+- Rien à signaler
 
 ## Actions d'amélioration pour le prochain sprint : 
 
