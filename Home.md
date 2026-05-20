@@ -1,4 +1,4 @@
-# Welcome to the ReVisE wiki!
+# Bienvenue dans le wiki du projet ReVisE !
 
 ## Architecture
 
