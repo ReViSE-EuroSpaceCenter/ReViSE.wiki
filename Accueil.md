@@ -13,7 +13,7 @@ La communication entre le frontend et le backend repose sur deux mécanismes com
 - **WebSockets** pour les échanges en temps réel : progression du jeu, mises à jour d’état et synchronisation instantanée ;
 - **API REST** pour les actions ponctuelles comme créer ou rejoindre une partie.
 
-Enfin, aucune **base de données persistante** n’est actuellement nécessaire. L’application stocke volontairement un minimum d’informations, uniquement pendant la durée d’une session, afin de limiter la complexité technique et de respecter la confidentialité des utilisateurs.
+Enfin, aucune **base de données persistante** n’est actuellement nécessaire. L’application stocke volontairement un minimum d’informations, uniquement pendant la durée d’une session, afin de respecter la confidentialité des utilisateurs.
 
 ---
 
