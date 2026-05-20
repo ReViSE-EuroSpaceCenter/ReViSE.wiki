@@ -1,8 +1,8 @@
-# Welcome to the ReViSE wiki!
+# Welcome to the ReVisE wiki!
 
 ## Architecture
 
-ReViSE repose sur une architecture **client-serveur**, pensée pour garantir une communication fluide et une synchronisation en temps réel entre les différentes équipes participant à une même partie.
+ReVisE repose sur une architecture **client-serveur**, pensée pour garantir une communication fluide et une synchronisation en temps réel entre les différentes équipes participant à une même partie.
 
 Le **frontend** correspond à l’interface utilisée par chaque équipe. Chaque session de jeu fonctionne comme un client indépendant connecté au serveur central.
 
