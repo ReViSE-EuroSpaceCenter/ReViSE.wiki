@@ -71,10 +71,10 @@ Remarques :
 
 ## Fonctionnalités présentées :
 
-- Page d'accueil [RAS]
-- Création d'un lobby [RAS]
-- Rejoindre un lobby [RAS]
-- Lancer une partie [RAS]
+- Page d'accueil [OK]
+- Création d'un lobby [OK]
+- Rejoindre un lobby [OK]
+- Lancer une partie [OK]
 
 ## Feedback reçu :
 
