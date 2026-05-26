@@ -2,7 +2,11 @@
 
 ## Architecture
 
-ReVisE repose sur une architecture **client-serveur**, pensée pour garantir une communication fluide et une synchronisation en temps réel entre les différentes équipes participant à une même partie.
+
+<img width="2048" height="506" alt="WebServeur" src="https://github.com/user-attachments/assets/e33063c1-0b89-46a8-b81a-8b272726a102" />
+
+
+ReVisE repose sur une architecture **client-serveur** (représentée par l'image ci-dessus), pensée pour garantir une communication fluide et une synchronisation en temps réel entre les différentes équipes participant à une même partie.
 
 Le **frontend** correspond à l’interface utilisée par chaque équipe. Chaque session de jeu fonctionne comme un client indépendant connecté au serveur central.
 
