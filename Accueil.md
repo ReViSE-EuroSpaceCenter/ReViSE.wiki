@@ -49,5 +49,5 @@ Bien que d’autres solutions comme **.NET** ou **FastAPI** aient été envisag�
 
 L'image ci-dessous décrit une interaction avec l'application : les utilisateurs (l'animateur ou une équipe) vont effectuer une action directe (flèche pleine) sur l'application, validation d'une mission, encodage de ressources, ..., qui va provoquer l’envoi d’un événement WebSocket (flèche pointillée) afin de permettre la synchronisation des clients en temps réel.
 
-<img width="948" height="686" alt="Serveur" src="https://github.com/user-attachments/assets/a76a0495-c7d7-430c-abae-805349c0ef57" />
+<img width="479" height="343" alt="Serveur" src="https://github.com/user-attachments/assets/a76a0495-c7d7-430c-abae-805349c0ef57" />
 
